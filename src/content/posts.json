@@ -1,5 +1,53 @@
 [
   {
+    "slug": "documents-to-keep-after-solar-panel-installation-chennai",
+    "title": "Documents to Keep after Solar Panel Installation in Chennai",
+    "description": "The file a homeowner should keep after solar panel installation in Chennai or Madipakkam: bills, datasheets, net meter papers, and warranty terms.",
+    "category": "Buying guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/solar-documents-folder.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Chennai is a 25-year asset with a short stack of papers. The papers are what a warranty claim, a house sale, or a TANGEDCO query will ask for. A photo album of the terrace is not a substitute."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/solar-documents-folder.jpg",
+        "alt": "Completed rooftop solar installation with cable routes recorded for the homeowner file"
+      },
+      {
+        "type": "h2",
+        "text": "What belongs in the folder"
+      },
+      {
+        "type": "p",
+        "html": "Keep the signed quote and the bill of materials, the module and inverter datasheets, serial numbers, the tax invoice, the labour warranty, and the net meter acknowledgement. Add the single-line diagram and a photo of the inverter nameplate. Solar panel installation in Madipakkam should also leave you the earthing test note from commissioning day."
+      },
+      {
+        "type": "h2",
+        "text": "Why serial numbers matter"
+      },
+      {
+        "type": "p",
+        "html": "A panel claim goes to the manufacturer with the serial number and the invoice date. An inverter claim needs the same. If those numbers exist only on a sticker that fades on the terrace, the claim becomes an argument. Photograph them on day one and store the pictures with the invoice."
+      },
+      {
+        "type": "note",
+        "html": "<strong>Subsidy papers are separate.</strong> The PM Surya Ghar acknowledgement is not the installer invoice. Keep both until the amount reaches your bank."
+      },
+      {
+        "type": "h2",
+        "text": "If you sell the house"
+      },
+      {
+        "type": "p",
+        "html": "The buyer and the EB transfer will ask whose name the plant and the meter are in. A complete folder makes that afternoon short. The list of what the contract should have promised is in <a href=\"/blog/solar-installation-contract-what-to-ask-chennai\">what to ask before you sign</a>."
+      }
+    ],
+    "date": "29 November 2026"
+  },
+  {
     "slug": "seasonal-cleaning-after-solar-panel-installation-madipakkam",
     "title": "Seasonal Cleaning after Solar Panel Installation in Madipakkam",
     "description": "How often to clean after solar panel installation in Madipakkam and Chennai, from summer dust to the northeast monsoon, and what the visit costs.",
