@@ -1,5 +1,53 @@
 [
   {
+    "slug": "dc-cables-and-connectors-solar-installation-chennai",
+    "title": "DC Cables and Connectors for Solar Panel Installation in Chennai",
+    "description": "What cable and connector specification to expect on solar panel installation in Chennai and Madipakkam, and which shortcuts show up as heat later.",
+    "category": "Technical guide",
+    "minutes": "7 min read",
+    "image": "/media/blog/dc-cables-connectors.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "The modules get the attention. The DC wiring is where a cheap solar panel installation in Chennai fails in year three. Heat, UV, and a loose connector do more damage than a dusty glass."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/dc-cables-connectors.jpg",
+        "alt": "DC cabling and connectors on a Chennai rooftop solar installation"
+      },
+      {
+        "type": "h2",
+        "text": "What the cable should be"
+      },
+      {
+        "type": "p",
+        "html": "Rooftop DC cable should be solar-rated, UV stable, and sized for the string current with a margin. 4 mm² is the common size on a residential string. It should be clipped, not left lying in a puddle line, and it should enter the inverter through a gland. Solar panel installation in Madipakkam near the marsh sees enough damp that an open gland is not a small miss."
+      },
+      {
+        "type": "h2",
+        "text": "Connectors have to match"
+      },
+      {
+        "type": "p",
+        "html": "MC4-style connectors should be the same family, crimped with the right tool, and fully clicked. Mixing two brands in one joint is a common source of heat. A joint that pulls off in the hand was never made. The crew should not cut the factory lead off a module unless the run truly requires it."
+      },
+      {
+        "type": "note",
+        "html": "<strong>Ask for the cable make on the quote.</strong> “DC wire included” does not say whether it is solar cable or ordinary building wire. Ordinary wire chalks in the sun."
+      },
+      {
+        "type": "h2",
+        "text": "What you can see from the terrace"
+      },
+      {
+        "type": "p",
+        "html": "After solar panel installation in Chennai, look for cables tied to the rail, drip loops before they enter a box, and no connector sitting in standing water. The longer checklist is in <a href=\"/blog/solar-installation-quality-checklist\">the installation quality checklist</a>."
+      }
+    ],
+    "date": "30 November 2026"
+  },
+  {
     "slug": "documents-to-keep-after-solar-panel-installation-chennai",
     "title": "Documents to Keep after Solar Panel Installation in Chennai",
     "description": "The file a homeowner should keep after solar panel installation in Chennai or Madipakkam: bills, datasheets, net meter papers, and warranty terms.",
