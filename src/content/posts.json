@@ -1,5 +1,53 @@
 [
   {
+    "slug": "how-to-read-a-solar-generation-estimate-chennai",
+    "title": "How to Read a Generation Estimate for Solar Panel Installation in Chennai",
+    "description": "How to judge the units promised on a solar panel installation quote in Chennai and Madipakkam, including monsoon months and heat.",
+    "category": "Buying guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/generation-estimate-tablet.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "A solar panel installation quote in Chennai often promises a round monthly unit figure. That figure is useful only if you know which month it describes. A number copied from March will not arrive in November."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/generation-estimate-tablet.jpg",
+        "alt": "Inverter generation screen after solar panel installation in Chennai"
+      },
+      {
+        "type": "h2",
+        "text": "A workable yearly average"
+      },
+      {
+        "type": "p",
+        "html": "In this city, about 110 to 130 units per kilowatt per month, averaged across the year, is a fair planning band for an unshaded south-facing roof. Solar panel installation in Madipakkam on a roof with afternoon tank shade should be estimated lower. A quote that promises 160 units per kilowatt every month, including the monsoon, is selling a best day as a typical day."
+      },
+      {
+        "type": "h2",
+        "text": "Ask for the assumptions"
+      },
+      {
+        "type": "p",
+        "html": "The estimate should say the tilt, the direction, and whether shade was deducted. It should be a yearly total you can divide, not a single heroic month. Losses for heat, cable, and dust belong inside the number. If they are ignored, the bill savings will miss the brochure."
+      },
+      {
+        "type": "note",
+        "html": "<strong>Compare quotes on yearly units, not on the sticker wattage.</strong> Two 5 kW plants on two different roofs are not the same plant."
+      },
+      {
+        "type": "h2",
+        "text": "After the meter is on"
+      },
+      {
+        "type": "p",
+        "html": "The monitoring app is the test of the estimate. Keep the first twelve months. A shortfall of a few percent in a wet November is weather. A shortfall every clear month is a design or a fault. The month-by-month bands are in <a href=\"/blog/monitoring-solar-system-output-chennai\">reading the first year’s output</a>."
+      }
+    ],
+    "date": "1 December 2026"
+  },
+  {
     "slug": "dc-cables-and-connectors-solar-installation-chennai",
     "title": "DC Cables and Connectors for Solar Panel Installation in Chennai",
     "description": "What cable and connector specification to expect on solar panel installation in Chennai and Madipakkam, and which shortcuts show up as heat later.",
