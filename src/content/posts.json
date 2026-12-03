@@ -1,5 +1,53 @@
 [
   {
+    "slug": "adding-a-battery-later-solar-chennai",
+    "title": "Adding a Battery Later to Solar Panel Installation in Chennai",
+    "description": "When a battery is worth adding after solar panel installation in Chennai or Madipakkam, and which inverter choice keeps that option open.",
+    "category": "Buying guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/home-battery-beside-inverter.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Most solar panel installation in Chennai is grid-tied and has no battery. The grid covers the night. A battery is a later decision, usually because power cuts became painful or because an EV arrived. The inverter you buy now decides whether that later step is simple."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/home-battery-beside-inverter.jpg",
+        "alt": "Inverter location planned so a battery can be added after solar panel installation"
+      },
+      {
+        "type": "h2",
+        "text": "What “battery-ready” should mean"
+      },
+      {
+        "type": "p",
+        "html": "A hybrid inverter can charge a battery from the panels and run selected circuits during a TANGEDCO outage. A plain grid-tied inverter cannot. If the quote says battery-ready, ask for the model number and the battery voltage it accepts. A phrase with no model is not a port on the wall."
+      },
+      {
+        "type": "h2",
+        "text": "What a battery does not do"
+      },
+      {
+        "type": "p",
+        "html": "It does not make the plant free of EB. It stores a limited number of units. A small lithium pack may cover lights and fans for a few hours, not two air conditioners through a long outage. Solar panel installation in Madipakkam should size that pack from the circuits you actually want on, not from the full house load."
+      },
+      {
+        "type": "note",
+        "html": "<strong>Adding it later costs more than including a hybrid inverter now.</strong> It costs less than buying a battery you will not use. Decide from the outage pattern on your street, not from a brochure."
+      },
+      {
+        "type": "h2",
+        "text": "A sensible order"
+      },
+      {
+        "type": "p",
+        "html": "Commission the grid-tied plant, watch a year of units, then add storage if the cuts justify it. The difference between the layouts is in <a href=\"/blog/on-grid-vs-off-grid-vs-hybrid-solar\">on-grid, off-grid, and hybrid</a>. For the first plant, start with <a href=\"/quote\">a roof survey</a>."
+      }
+    ],
+    "date": "3 December 2026"
+  },
+  {
     "slug": "coastal-air-and-mounting-structure-madipakkam",
     "title": "Coastal Air and the Mounting Structure for Solar Panel Installation in Madipakkam",
     "description": "Why the mounting structure for solar panel installation in Madipakkam and coastal Chennai should be hot-dip galvanised or aluminium, not thin painted steel.",
