@@ -1,52 +1,5 @@
 [
   {
-    "slug": "module-wattage-for-a-small-chennai-terrace",
-    "title": "Choosing Module Wattage for Solar Panel Installation in Chennai",
-    "description": "How 540 W and higher modules change solar panel installation in Chennai and Madipakkam when the terrace is small, and what matters more than the wattage sticker.",
-    "category": "Technical guide",
-    "minutes": "6 min read",
-    "image": "/media/blog/module-wattage-small-terrace.jpg",
-    "blocks": [
-      {
-        "type": "p",
-        "html": "Solar panel installation in Chennai is often sold as a race to a higher wattage sticker. On a small Madipakkam terrace the question is how many modules fit in the clear patch, and whether the string voltage still suits the inverter."
-      },
-      {
-        "type": "img",
-        "src": "/media/blog/module-wattage-small-terrace.jpg",
-        "alt": "Modules laid out on a residential terrace for solar panel installation in Chennai"
-      },
-      {
-        "type": "h2",
-        "text": "Higher wattage is a larger module"
-      },
-      {
-        "type": "p",
-        "html": "A 580 W or 600 W module is physically bigger than an older 440 W module. On a narrow roof between a tank and a stair, two smaller modules can fit where one large module cannot. The plant kilowatts are the sum of what fits, not the highest number in the catalogue. Solar panel installation in Madipakkam on a single-row roof should be drawn to that width first."
-      },
-      {
-        "type": "h2",
-        "text": "The inverter has to match the string"
-      },
-      {
-        "type": "p",
-        "html": "Fewer, larger modules change the string voltage. The inverter’s MPPT window has to accept that voltage on a hot afternoon and on a cool January morning. A module upgrade that ignores the inverter is not an upgrade. The datasheet check takes minutes and prevents a string that sits outside the window."
-      },
-      {
-        "type": "note",
-        "html": "<strong>Efficiency and temperature coefficient beat the wattage headline.</strong> A slightly smaller module that runs cooler can produce more units on this coast."
-      },
-      {
-        "type": "h2",
-        "text": "What to compare"
-      },
-      {
-        "type": "p",
-        "html": "Compare module dimensions, temperature coefficient, and product warranty, then the price per watt of the whole plant. The buying checklist is in <a href=\"/blog/how-to-compare-solar-quotes\">how to compare solar quotes</a>."
-      }
-    ]
-  },
-  {
     "slug": "while-you-wait-for-the-net-meter-chennai",
     "title": "What to Do While You Wait for the Net Meter after Solar Panel Installation in Chennai",
     "description": "How to use the plant and what to track between solar panel installation in Chennai or Madipakkam and the day TANGEDCO commissions the net meter.",
