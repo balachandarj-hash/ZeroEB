@@ -1,5 +1,53 @@
 [
   {
+    "slug": "while-you-wait-for-the-net-meter-chennai",
+    "title": "What to Do While You Wait for the Net Meter after Solar Panel Installation in Chennai",
+    "description": "How to use the plant and what to track between solar panel installation in Chennai or Madipakkam and the day TANGEDCO commissions the net meter.",
+    "category": "Installation guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/waiting-for-net-meter.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Chennai is often switched on weeks before the net meter arrives. The panels still power the house in daylight. The bill does not yet show export. That gap confuses people who expect the first statement to collapse."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/waiting-for-net-meter.jpg",
+        "alt": "Net meter position at a Chennai home after solar panel installation"
+      },
+      {
+        "type": "h2",
+        "text": "Use the daytime load"
+      },
+      {
+        "type": "p",
+        "html": "Run the washing, the pump, and the heavier daytime work while the sun is up. Those units are used in the house and do not depend on the export register. Units you do not use may flow out without being credited until the bidirectional meter is in. Solar panel installation in Madipakkam should have the application filed on installation day so this window stays short."
+      },
+      {
+        "type": "h2",
+        "text": "Watch the inverter, not the bill"
+      },
+      {
+        "type": "p",
+        "html": "The inverter total is the proof the plant is alive. Note a clear day’s units once a week. If generation falls on a bright afternoon, call the installer with the error code before the meter appointment. Do not wait for the bill to reveal a fault that has been on the screen."
+      },
+      {
+        "type": "note",
+        "html": "<strong>The old meter is not a savings meter.</strong> Until TANGEDCO swaps it, the statement can look like the months before solar. That is the queue at the sub-division, not a silent array."
+      },
+      {
+        "type": "h2",
+        "text": "Who follows the file"
+      },
+      {
+        "type": "p",
+        "html": "Ask for the acknowledgement number and follow it every fortnight. The steps are in <a href=\"/blog/tangedco-net-meter-application-solar-chennai\">the TANGEDCO net meter application</a>. When the new meter is commissioned, the next full cycle is the one that shows the change, as explained in <a href=\"/blog/when-does-the-eb-bill-change\">when the EB bill changes</a>."
+      }
+    ],
+    "date": "6 December 2026"
+  },
+  {
     "slug": "module-wattage-for-a-small-chennai-terrace",
     "title": "Choosing Module Wattage for Solar Panel Installation in Chennai",
     "description": "How 540 W and higher modules change solar panel installation in Chennai and Madipakkam when the terrace is small, and what matters more than the wattage sticker.",
