@@ -1,5 +1,57 @@
 [
   {
+    "slug": "grid-voltage-trips-solar-inverter-chennai",
+    "title": "When Grid Voltage Trips Solar Panel Installation in Chennai",
+    "description": "Why a solar inverter in Chennai or Madipakkam shuts off on a sunny afternoon when the lane voltage rises, and what the family should check.",
+    "category": "Technical guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/grid-voltage-trips-solar-inverter-chennai.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Chennai can switch itself off on a clear afternoon even though the panels are in full sun. The usual cause is the lane voltage climbing above the inverter’s limit, not a failed module."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/grid-voltage-trips-solar-inverter-chennai.jpg",
+        "alt": "Solar inverter display on a wall in a Chennai house during a bright afternoon"
+      },
+      {
+        "type": "h2",
+        "text": "What the screen is saying"
+      },
+      {
+        "type": "p",
+        "html": "The inverter shows a grid-voltage fault and waits. It is protecting the house wiring. Solar panel installation in Madipakkam sees this more often at the end of a street, where the supply already runs high before anyone exports power."
+      },
+      {
+        "type": "h2",
+        "text": "What you should not do"
+      },
+      {
+        "type": "p",
+        "html": "Do not open the cover and do not keep resetting it every few minutes. Note the time, photograph the code, and see whether the trip repeats only in the bright hours. A one-off blink during a TANGEDCO swing can clear itself."
+      },
+      {
+        "type": "h2",
+        "text": "What a proper fix looks like"
+      },
+      {
+        "type": "p",
+        "html": "The installer compares the voltage at the board with the inverter’s trip setting and with what the utility is actually delivering. Sometimes the setting can be brought within the allowed band. Sometimes the supply itself has to be reported. The plant is not “weak” because it paused."
+      },
+      {
+        "type": "note",
+        "html": "<strong>Generation lost in those minutes is real, but it is not a cracked panel.</strong> The monthly total still tells you more than one afternoon."
+      },
+      {
+        "type": "p",
+        "html": "If the same code appears on several clear days, call <a href=\"tel:+919042517415\">+91 9042517415</a> with the photo. The wider reading of daily units is in <a href=\"/blog/monitoring-solar-system-output-chennai\">how to read the first year’s output</a>."
+      }
+    ],
+    "date": "7 December 2026"
+  },
+  {
     "slug": "while-you-wait-for-the-net-meter-chennai",
     "title": "What to Do While You Wait for the Net Meter after Solar Panel Installation in Chennai",
     "description": "How to use the plant and what to track between solar panel installation in Chennai or Madipakkam and the day TANGEDCO commissions the net meter.",
