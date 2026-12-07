@@ -1,5 +1,57 @@
 [
   {
+    "slug": "wifi-monitoring-drops-out-madipakkam",
+    "title": "When Wi-Fi Drops after Solar Panel Installation in Madipakkam",
+    "description": "The inverter can keep generating after solar panel installation in Madipakkam even when the monitoring app goes blank. Here is how to tell the two problems apart.",
+    "category": "Technical guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/wifi-monitoring-drops-out-madipakkam.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Madipakkam often puts the inverter in a stairwell and the router in a front room. The app then goes quiet. That silence is not the same thing as the array stopping."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/wifi-monitoring-drops-out-madipakkam.jpg",
+        "alt": "Home router and a solar inverter on different floors of a Chennai house"
+      },
+      {
+        "type": "h2",
+        "text": "Look at the inverter first"
+      },
+      {
+        "type": "p",
+        "html": "If the display is counting units, solar panel installation in Chennai is still feeding the house. The data logger has only lost its path to the phone. Generation does not need Wi-Fi."
+      },
+      {
+        "type": "h2",
+        "text": "Most domestic inverters want 2.4 GHz"
+      },
+      {
+        "type": "p",
+        "html": "A router that offers only a 5 GHz name will refuse the dongle. Give the inverter the 2.4 GHz network, and keep that name stable. A mesh point nearer the stairwell fixes many Madipakkam houses without new cable."
+      },
+      {
+        "type": "h2",
+        "text": "Write the login down"
+      },
+      {
+        "type": "p",
+        "html": "The app password belongs in the same folder as the invoice. When the phone is replaced, someone has to sign in again. Two people in the house should know how."
+      },
+      {
+        "type": "note",
+        "html": "<strong>A blank app for a day is a network job.</strong> A blank inverter screen on a sunny noon is an electrical job. Do not mix them."
+      },
+      {
+        "type": "p",
+        "html": "The handover should include this check. What else belongs in the folder is in <a href=\"/blog/documents-to-keep-after-solar-panel-installation-chennai\">documents to keep after installation</a>."
+      }
+    ],
+    "date": "8 December 2026"
+  },
+  {
     "slug": "grid-voltage-trips-solar-inverter-chennai",
     "title": "When Grid Voltage Trips Solar Panel Installation in Chennai",
     "description": "Why a solar inverter in Chennai or Madipakkam shuts off on a sunny afternoon when the lane voltage rises, and what the family should check.",
