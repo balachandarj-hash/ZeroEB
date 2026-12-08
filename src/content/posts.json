@@ -1,5 +1,57 @@
 [
   {
+    "slug": "two-mppt-l-shaped-roof-chennai",
+    "title": "Why Two MPPTs Matter for Solar Panel Installation in Chennai",
+    "description": "An L-shaped terrace in Chennai or Madipakkam often faces two directions. The inverter needs two trackers or one roof will limit the other.",
+    "category": "Technical guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/two-mppt-l-shaped-roof-chennai.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Chennai on an L-shaped house rarely has one clean south slope. One wing faces south and the other faces west. Putting both on a single tracker makes the shadier wing set the pace."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/two-mppt-l-shaped-roof-chennai.jpg",
+        "alt": "L-shaped Chennai house roof with solar panels on two wings"
+      },
+      {
+        "type": "h2",
+        "text": "What an MPPT actually does"
+      },
+      {
+        "type": "p",
+        "html": "Each tracker finds the best operating point for the modules attached to it. Solar panel installation in Madipakkam with two directions should give each direction its own tracker, so the west wing does not drag the south wing down after lunch."
+      },
+      {
+        "type": "h2",
+        "text": "Shade belongs on its own string"
+      },
+      {
+        "type": "p",
+        "html": "A tank that shades three modules should not share a tracker with a clean row. The survey drawing should say which string is which. A quote that only says “5 kW inverter” has not answered this."
+      },
+      {
+        "type": "h2",
+        "text": "Ask before the inverter is ordered"
+      },
+      {
+        "type": "p",
+        "html": "Changing trackers later means changing the inverter. It is cheaper to choose a two-tracker model on the day the layout is agreed."
+      },
+      {
+        "type": "note",
+        "html": "<strong>Two roofs are two plants until the wiring says otherwise.</strong> The kilowatt total can match while the units do not."
+      },
+      {
+        "type": "p",
+        "html": "String choices are also covered in <a href=\"/blog/inverter-types-solar-panel-installation-madipakkam\">inverter types for Madipakkam roofs</a>."
+      }
+    ],
+    "date": "9 December 2026"
+  },
+  {
     "slug": "wifi-monitoring-drops-out-madipakkam",
     "title": "When Wi-Fi Drops after Solar Panel Installation in Madipakkam",
     "description": "The inverter can keep generating after solar panel installation in Madipakkam even when the monitoring app goes blank. Here is how to tell the two problems apart.",
