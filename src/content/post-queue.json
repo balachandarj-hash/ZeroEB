@@ -1,56 +1,5 @@
 [
   {
-    "slug": "east-west-split-solar-madipakkam",
-    "title": "East-West Arrays for Solar Panel Installation in Madipakkam",
-    "description": "When a Madipakkam terrace cannot face south, solar panel installation can use an east-west split and still cover a Chennai household’s daytime bill.",
-    "category": "Installation guide",
-    "minutes": "6 min read",
-    "image": "/media/blog/east-west-split-solar-madipakkam.jpg",
-    "blocks": [
-      {
-        "type": "p",
-        "html": "Solar panel installation in Madipakkam does not always get a clear south aspect. A flat terrace can still take an east row and a west row. The noon peak is lower. The morning and evening shoulders are wider, which often suits a house that is occupied all day."
-      },
-      {
-        "type": "img",
-        "src": "/media/blog/east-west-split-solar-madipakkam.jpg",
-        "alt": "East and west facing solar rows on a flat Chennai terrace"
-      },
-      {
-        "type": "h2",
-        "text": "What you give up and what you keep"
-      },
-      {
-        "type": "p",
-        "html": "A true south array in Chennai wins on annual units. An east-west split for solar panel installation in Chennai wins when south is blocked by a stair or a neighbour’s wall. The quote should say which case yours is, with a yearly figure, not a slogan."
-      },
-      {
-        "type": "h2",
-        "text": "Keep the rows on separate trackers"
-      },
-      {
-        "type": "p",
-        "html": "East and west do not peak together. They should not share one tracker. The structure can stay low, which also helps on a windy terrace."
-      },
-      {
-        "type": "h2",
-        "text": "Do not force a south tilt into a shadow"
-      },
-      {
-        "type": "p",
-        "html": "A steep south tilt that sits in shade for three hours loses more than a flatter east-west layout in the sun. Shade still comes first."
-      },
-      {
-        "type": "note",
-        "html": "<strong>Ask for the annual units, not the noon snapshot.</strong> East-west looks “smaller” at 1 pm and can still match the bill."
-      },
-      {
-        "type": "p",
-        "html": "Direction and tilt are set out in <a href=\"/blog/solar-panel-orientation-tilt-madipakkam\">panel orientation for south Chennai</a>."
-      }
-    ]
-  },
-  {
     "slug": "mangalore-tile-roof-solar-chennai",
     "title": "Solar Panel Installation in Chennai on a Mangalore Tile Roof",
     "description": "Tile roofs in Chennai and Madipakkam can take solar, but the fixings have to reach the rafters and the tiles have to go back without a leak.",
