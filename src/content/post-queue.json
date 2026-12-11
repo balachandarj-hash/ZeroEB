@@ -1,56 +1,5 @@
 [
   {
-    "slug": "metal-sheet-roof-solar-madipakkam",
-    "title": "Solar Panel Installation in Madipakkam on a Metal Sheet Roof",
-    "description": "A metal roof in Madipakkam or elsewhere in Chennai can hold solar if the clamps suit the sheet profile and the penetrations are sealed.",
-    "category": "Installation guide",
-    "minutes": "6 min read",
-    "image": "/media/blog/metal-sheet-roof-solar-madipakkam.jpg",
-    "blocks": [
-      {
-        "type": "p",
-        "html": "Solar panel installation in Madipakkam sometimes moves off the concrete terrace onto a sheet roof over a later room or a car porch. The sheet can carry modules. It cannot be treated like a slab."
-      },
-      {
-        "type": "img",
-        "src": "/media/blog/metal-sheet-roof-solar-madipakkam.jpg",
-        "alt": "Solar clamps on a corrugated metal roof of a Chennai home"
-      },
-      {
-        "type": "h2",
-        "text": "Match the clamp to the profile"
-      },
-      {
-        "type": "p",
-        "html": "A round corrugation and a trapezoidal sheet need different clamps. Solar panel installation in Chennai that uses the wrong clamp either crushes the crest or works loose. The quote should name the sheet and the clamp."
-      },
-      {
-        "type": "h2",
-        "text": "Seal every hole the same day"
-      },
-      {
-        "type": "p",
-        "html": "Where a screw must pass through the sheet, the washer and sealant are the waterproofing. A missing cap becomes a drip over the room below at the first northeast monsoon storm."
-      },
-      {
-        "type": "h2",
-        "text": "Heat is higher on a sheet"
-      },
-      {
-        "type": "p",
-        "html": "There is less thermal mass than on concrete. Leave a gap under the modules so air can move. That gap also lets leaves wash out."
-      },
-      {
-        "type": "note",
-        "html": "<strong>Do not stand on the unsupported span of a thin sheet.</strong> The crew walks on the screw lines, where the purlin is."
-      },
-      {
-        "type": "p",
-        "html": "If the sheet is only a lean-to below the main terrace, it may be better left empty. That case is discussed in the area notes on <a href=\"/areas/madipakkam\">solar in Madipakkam</a>."
-      }
-    ]
-  },
-  {
     "slug": "sloped-concrete-roof-solar-chennai",
     "title": "Solar Panel Installation in Chennai on a Sloped Concrete Roof",
     "description": "A sloping RCC roof in Chennai still needs a rail layout, a safe walk line, and flashings at every anchor.",
