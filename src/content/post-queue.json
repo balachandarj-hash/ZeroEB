@@ -1,56 +1,5 @@
 [
   {
-    "slug": "sloped-concrete-roof-solar-chennai",
-    "title": "Solar Panel Installation in Chennai on a Sloped Concrete Roof",
-    "description": "A sloping RCC roof in Chennai still needs a rail layout, a safe walk line, and flashings at every anchor.",
-    "category": "Installation guide",
-    "minutes": "6 min read",
-    "image": "/media/blog/sloped-concrete-roof-solar-chennai.jpg",
-    "blocks": [
-      {
-        "type": "p",
-        "html": "Solar panel installation in Chennai on a sloped concrete roof follows the slab you already have. The rails run with the slope. Anchors are flashed. A walk line is left at the eaves so nobody has to climb the glass."
-      },
-      {
-        "type": "img",
-        "src": "/media/blog/sloped-concrete-roof-solar-chennai.jpg",
-        "alt": "Solar panels following the slope of a concrete Chennai roof"
-      },
-      {
-        "type": "h2",
-        "text": "The slope is a given"
-      },
-      {
-        "type": "p",
-        "html": "If the slab falls to the west, the array faces west. Solar panel installation in Madipakkam should say that in the estimate instead of quoting a south-facing number from another house."
-      },
-      {
-        "type": "h2",
-        "text": "Water must still reach the outlet"
-      },
-      {
-        "type": "p",
-        "html": "Rails and cables should not dam the slope. A cable lying across the fall holds silt. Clips keep the cable on the high side of the rail."
-      },
-      {
-        "type": "h2",
-        "text": "Anchors on a slope take more pull"
-      },
-      {
-        "type": "p",
-        "html": "The foot is in tension as well as shear when the wind gets under the module. The fixing depth and the sealant are not optional details."
-      },
-      {
-        "type": "note",
-        "html": "<strong>Ask where the crew will stand.</strong> If the answer is “on the panels”, the layout is not finished."
-      },
-      {
-        "type": "p",
-        "html": "Wind and structure choices are in <a href=\"/blog/coastal-air-and-mounting-structure-madipakkam\">coastal air and the mounting structure</a>."
-      }
-    ]
-  },
-  {
     "slug": "neighbour-extra-floor-shade-madipakkam",
     "title": "When a Neighbour Builds Higher after Solar Panel Installation in Madipakkam",
     "description": "A new floor next door can shade a solar panel installation in Madipakkam or Chennai. Here is what to record, and what can still be changed.",
