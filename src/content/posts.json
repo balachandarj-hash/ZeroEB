@@ -1,5 +1,57 @@
 [
   {
+    "slug": "neighbour-extra-floor-shade-madipakkam",
+    "title": "When a Neighbour Builds Higher after Solar Panel Installation in Madipakkam",
+    "description": "A new floor next door can shade a solar panel installation in Madipakkam or Chennai. Here is what to record, and what can still be changed.",
+    "category": "Local guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/neighbour-extra-floor-shade-madipakkam.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Madipakkam is designed for the sky you have on survey day. A neighbour who adds a floor later can put a new shadow across the front row. The plant does not become worthless. It does need an honest look."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/neighbour-extra-floor-shade-madipakkam.jpg",
+        "alt": "A taller neighbouring house casting shade on rooftop solar panels"
+      },
+      {
+        "type": "h2",
+        "text": "Photograph the shade through one clear day"
+      },
+      {
+        "type": "p",
+        "html": "Note when the shadow arrives and which modules go dark. Solar panel installation in Chennai loses the most when the shaded modules share a string with clean ones. A tracker that can be split, or a different stringing, limits the damage."
+      },
+      {
+        "type": "h2",
+        "text": "What you cannot force"
+      },
+      {
+        "type": "p",
+        "html": "You cannot order the neighbour to stop a permitted floor. You can move a row, drop a shaded module out of the string, or add optimisers on the affected panels if the inverter allows it."
+      },
+      {
+        "type": "h2",
+        "text": "Design with a margin if a vacant plot sits to the south"
+      },
+      {
+        "type": "p",
+        "html": "If an empty site is due south, the original layout should not depend on that light forever. Say so in the survey."
+      },
+      {
+        "type": "note",
+        "html": "<strong>A new shadow is a layout problem first.</strong> Do not replace the whole array because one row dimmed."
+      },
+      {
+        "type": "p",
+        "html": "How shade already changes strings is in <a href=\"/blog/water-tank-shade-solar-panel-installation-madipakkam\">water tank shade</a>."
+      }
+    ],
+    "date": "14 December 2026"
+  },
+  {
     "slug": "sloped-concrete-roof-solar-chennai",
     "title": "Solar Panel Installation in Chennai on a Sloped Concrete Roof",
     "description": "A sloping RCC roof in Chennai still needs a rail layout, a safe walk line, and flashings at every anchor.",
