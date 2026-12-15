@@ -1,5 +1,57 @@
 [
   {
+    "slug": "dish-antenna-shade-solar-madipakkam",
+    "title": "Dish Antennas and Solar Panel Installation in Madipakkam",
+    "description": "A dish, a TV aerial, or a small mast on a Madipakkam terrace can shade solar panel installation in Chennai more than its size suggests.",
+    "category": "Installation guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/dish-antenna-shade-solar-madipakkam.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Madipakkam often finds a dish or an aerial already bolted where the best row should go. The dish can stay. It should not stay in the middle of the string."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/dish-antenna-shade-solar-madipakkam.jpg",
+        "alt": "A dish antenna relocated away from solar panels on a terrace"
+      },
+      {
+        "type": "h2",
+        "text": "Move the dish, do not build around a mistake"
+      },
+      {
+        "type": "p",
+        "html": "A dish on a short pole throws a hard shadow that walks across the modules. Relocating it to the parapet, outside the array, is a small job compared with a lifetime of a shaded cell. Solar panel installation in Chennai should include that shift in the scope when the survey sees it."
+      },
+      {
+        "type": "h2",
+        "text": "Cables from the aerial"
+      },
+      {
+        "type": "p",
+        "html": "The aerial cable should not be tied to the DC run. Different trades return later and cut whichever cable is in the way. Keep them apart and note both routes on the sketch."
+      },
+      {
+        "type": "h2",
+        "text": "New dishes after handover"
+      },
+      {
+        "type": "p",
+        "html": "Tell the family not to let a later technician stand a new dish inside the row. One pole can undo the layout."
+      },
+      {
+        "type": "note",
+        "html": "<strong>A small shadow at noon becomes a long shadow in December.</strong> Look at the dish’s winter position, not only today’s."
+      },
+      {
+        "type": "p",
+        "html": "Send terrace photos before the visit, as described in <a href=\"/blog/free-solar-site-inspection-chennai\">the free site inspection</a>."
+      }
+    ],
+    "date": "16 December 2026"
+  },
+  {
     "slug": "coconut-tree-shade-solar-chennai",
     "title": "Coconut Trees and Solar Panel Installation in Chennai",
     "description": "A coconut crown in a Chennai or Madipakkam compound moves shade across solar panels through the day. Trim by agreement, or keep that band empty.",
