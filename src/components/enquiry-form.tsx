@@ -84,31 +84,59 @@ export function EnquiryForm({
     }
     setStatus("sending")
     setMessage("Sending your enquiry…")
-    const payload: Record<string, string> = {
+    const payload: Record<string, string | boolean> = {
       _subject: subjects[source] || `New ZeroEB enquiry from ${name}`,
       _template: "table",
       _captcha: "false",
       name,
       phone,
       source,
+      whatsapp_opt_in: data.whatsapp_opt_in === "yes",
+      source_page: typeof window !== "undefined" ? window.location.pathname : "",
+    }
+    if (typeof window !== "undefined") {
+      const params = new URLSearchParams(window.location.search)
+      const utmSource = params.get("utm_source")
+      const utmCampaign = params.get("utm_campaign")
+      if (utmSource) payload.utm_source = utmSource.slice(0, 100)
+      if (utmCampaign) payload.utm_campaign = utmCampaign.slice(0, 100)
     }
     for (const [key, value] of Object.entries(data)) {
-      if (key === "company" || key === "name" || key === "phone") continue
+      if (key === "company" || key === "name" || key === "phone" || key === "whatsapp_opt_in") continue
       const text = String(value || "").replace(/\s+/g, " ").trim()
       if (text) payload[key] = text.slice(0, 2000)
     }
-    const email = payload.email
+    const email = typeof payload.email === "string" ? payload.email : ""
     if (email) payload._replyto = email
     try {
-      const response = await fetch(`https://formsubmit.co/ajax/${site.email}`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify(payload),
-      })
-      if (!response.ok) throw new Error("The enquiry desk is unavailable right now.")
+      let delivered = false
+      if (site.crmIntakeUrl) {
+        try {
+          const crmResp = await fetch(site.crmIntakeUrl, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify(payload),
+          })
+          if (crmResp.ok) delivered = true
+        } catch {
+          // Fall back to FormSubmit email delivery below if CRM is unreachable
+        }
+      }
+      if (!delivered) {
+        const response = await fetch(`https://formsubmit.co/ajax/${site.email}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(payload),
+        })
+        if (!response.ok) throw new Error("The enquiry desk is unavailable right now.")
+      }
       form.reset()
       setStatus("sent")
-      setMessage("Thank you. Your enquiry has been sent to ZeroEB. We will call you to confirm.")
+      setMessage(
+        payload.whatsapp_opt_in
+          ? "Thank you. Your enquiry is saved with ZeroEB—check WhatsApp shortly or expect our call to confirm."
+          : "Thank you. Your enquiry has been sent to ZeroEB. We will call you to confirm.",
+      )
     } catch (error) {
       setStatus("error")
       setMessage(
@@ -137,6 +165,16 @@ export function EnquiryForm({
           </div>
         )
       })}
+      <label className="flex items-start gap-3 text-sm leading-snug text-ink">
+        <input
+          type="checkbox"
+          name="whatsapp_opt_in"
+          value="yes"
+          defaultChecked
+          className="mt-1 size-4 accent-green"
+        />
+        <span>Send quote updates &amp; site-visit confirmation on WhatsApp</span>
+      </label>
       <Button
         type="submit"
         disabled={status === "sending"}

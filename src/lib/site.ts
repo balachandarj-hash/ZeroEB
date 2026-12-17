@@ -23,6 +23,7 @@ export const site = {
     { label: "YouTube", href: "https://www.youtube.com/@zero_eb" },
   ],
   gaId: "G-HM2L5ZZCHR",
+  crmIntakeUrl: "https://zeroeb-crm-973629841015.us-east1.run.app/api/leads/intake",
 } as const
 
 export const nav = [
