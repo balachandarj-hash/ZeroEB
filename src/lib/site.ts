@@ -7,7 +7,6 @@ export const site = {
   email: "ecopower2026@gmail.com",
   phones: [
     { display: "+91 90425 17415", tel: "+919042517415" },
-    { display: "+91 63854 67892", tel: "+916385467892" },
   ],
   whatsapp: "919042517415",
   hours: "Monday to Saturday, 9:00 am – 7:00 pm",
