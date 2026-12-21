@@ -1,56 +1,5 @@
 [
   {
-    "slug": "do-not-cover-panels-with-a-tarpaulin",
-    "title": "Do Not Cover Solar Panel Installation in Chennai with a Tarpaulin",
-    "description": "A tarpaulin over solar panel installation in Chennai or Madipakkam holds heat, traps water, and is the wrong way to face a storm.",
-    "category": "Maintenance",
-    "minutes": "6 min read",
-    "image": "/media/blog/do-not-cover-panels-with-a-tarpaulin.jpg",
-    "blocks": [
-      {
-        "type": "p",
-        "html": "Solar panel installation in Chennai is built to be rained on. A tarpaulin tied over the modules before a storm feels careful and does harm. It shades the array, holds a pool, and becomes a sail."
-      },
-      {
-        "type": "img",
-        "src": "/media/blog/do-not-cover-panels-with-a-tarpaulin.jpg",
-        "alt": "Solar panels left uncovered on a Chennai terrace before rain, with a folded tarp stored aside"
-      },
-      {
-        "type": "h2",
-        "text": "Glass is the weather surface"
-      },
-      {
-        "type": "p",
-        "html": "Modules are rated to take rain and hail within their specification. Solar panel installation in Madipakkam does not need a cover for an ordinary monsoon night. The cover stops generation for as long as it stays on, and people forget it for days."
-      },
-      {
-        "type": "h2",
-        "text": "Wind is the real risk"
-      },
-      {
-        "type": "p",
-        "html": "A loose tarp pulls at the rails. If a cyclone warning is serious enough to protect loose objects, the loose objects are pots and sheets, not the bolted array. Take the tarp off the terrace entirely."
-      },
-      {
-        "type": "h2",
-        "text": "After the storm"
-      },
-      {
-        "type": "p",
-        "html": "Look for debris and for a new drip at an anchor. Do not re-cover the glass while you think about it."
-      },
-      {
-        "type": "note",
-        "html": "<strong>Leave the array bare.</strong> Cover the stairhead if you must cover something."
-      },
-      {
-        "type": "p",
-        "html": "Rain and output are explained in <a href=\"/blog/does-heavy-rain-affect-solar-panel-generation\">does heavy rain affect generation</a>."
-      }
-    ]
-  },
-  {
     "slug": "first-rain-after-solar-installation-chennai",
     "title": "The First Rain after Solar Panel Installation in Chennai",
     "description": "The first heavy rain is the real waterproofing test of solar panel installation in Chennai or Madipakkam. Walk the rooms below, not only the terrace.",
