@@ -4,8 +4,9 @@ import { videos } from "@/lib/content"
 import { site } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "Solar videos",
-  description: "Short ZeroEB videos on subsidy, sizing, damaged panels, and what a Chennai rooftop installation actually involves.",
+  title: "Solar Videos & Rooftop Walkthroughs in Chennai",
+  description: "Short ZeroEB videos on PM Surya Ghar subsidy, sizing, panel maintenance, and what a Chennai rooftop installation actually involves.",
+  alternates: { canonical: "/videos/" },
 }
 
 export default function VideosPage() {

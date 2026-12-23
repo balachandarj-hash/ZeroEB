@@ -4,23 +4,22 @@ import { Container } from "@/components/section"
 import { site } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "Contact",
-  description: "Call, email, or visit ZeroEB in Madipakkam for a solar site visit, quote, or panel-cleaning appointment.",
+  title: "Contact ZeroEB — Solar Installers in Madipakkam, Chennai",
+  description: "Call, email, or visit ZeroEB in Madipakkam, Chennai for a free rooftop solar site survey, PM Surya Ghar quote, or panel-cleaning appointment.",
+  alternates: { canonical: "/contact/" },
 }
 
 export default function ContactPage() {
-  const map = `https://www.openstreetmap.org/export/embed.html?bbox=80.186%2C12.968%2C80.196%2C12.976&layer=mapnik&marker=${site.address.lat}%2C${site.address.lng}`
-
   return (
     <main>
       <section className="bg-cream">
         <Container className="py-16">
           <p className="text-[0.72rem] font-bold tracking-[0.16em] text-green uppercase">Contact</p>
           <h1 className="mt-3 max-w-3xl font-serif text-[clamp(2.2rem,4.5vw,3.6rem)] leading-[1.12] text-navy">
-            We’re ready when you are.
+            Visit or call our Madipakkam solar office.
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-[#3c4d5c]">
-            For a site visit, a quote, or a short solar question, contact the ZeroEB team in Madipakkam.
+            For a free roof survey, PM Surya Ghar subsidy quote, or panel-cleaning appointment anywhere in Chennai, reach out to ZeroEB.
           </p>
         </Container>
       </section>
@@ -45,10 +44,20 @@ export default function ContactPage() {
               <p className="text-xs font-bold tracking-[0.16em] text-green uppercase">Visit</p>
               <p className="mt-2 text-sm leading-relaxed">{site.address.line}</p>
               <p className="mt-2 text-sm text-muted-foreground">{site.hours}</p>
+              <a
+                href={site.gbpUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-3 inline-block text-sm font-semibold text-green underline underline-offset-4"
+              >
+                Open Zero EB on Google Maps &amp; Reviews →
+              </a>
             </div>
             <iframe
-              title="ZeroEB office on Medavakkam Main Road"
-              src={map}
+              title="Zero EB office on Medavakkam Main Road, Madipakkam"
+              src={site.googleMapsEmbedUrl}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
               className="h-64 w-full border border-line"
             />
           </div>

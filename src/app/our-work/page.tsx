@@ -5,8 +5,9 @@ import { Container } from "@/components/section"
 import { work } from "@/lib/content"
 
 export const metadata: Metadata = {
-  title: "Our work",
-  description: "Residential rooftop solar installations by ZeroEB across Chennai, from structure work to completed plants.",
+  title: "Our Rooftop Solar Projects in Chennai",
+  description: "Residential rooftop solar installations by ZeroEB across Madipakkam and Chennai, from mounting structure work to commissioned plants.",
+  alternates: { canonical: "/our-work/" },
 }
 
 export default function WorkPage() {

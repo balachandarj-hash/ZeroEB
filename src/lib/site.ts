@@ -2,8 +2,11 @@ export const site = {
   name: "ZeroEB",
   legalName: "Zero EB",
   url: "https://zeroeb.com",
+  gbpUrl: "https://share.google/k2gjid1M57H07E3FN",
+  googleMapsEmbedUrl:
+    "https://maps.google.com/maps?q=Zero+EB,+No.5,+MSP+Complex,+Medavakkam+Main+Rd,+Madipakkam,+Chennai&ll=12.9721511,80.1911484&z=16&output=embed",
   description:
-    "Solar installation in Chennai by ZeroEB. Rooftop solar for homes in Madipakkam and across the city—site survey, design, TANGEDCO support, and installation.",
+    "Trusted residential solar installers in Chennai & Madipakkam. Turnkey rooftop solar installation, PM Surya Ghar ₹78,000 subsidy support, and TANGEDCO/TNPDCL net metering.",
   email: "ecopower2026@gmail.com",
   phones: [
     { display: "+91 90425 17415", tel: "+919042517415" },
@@ -21,10 +24,71 @@ export const site = {
     { label: "Facebook", href: "https://www.facebook.com/zeroebdotcom" },
     { label: "Instagram", href: "https://www.instagram.com/zeroebdotcom/" },
     { label: "YouTube", href: "https://www.youtube.com/@zero_eb" },
+    { label: "Google Maps", href: "https://share.google/k2gjid1M57H07E3FN" },
   ],
   gaId: "G-HM2L5ZZCHR",
   crmIntakeUrl: "https://zeroeb-crm-973629841015.us-east1.run.app/api/leads/intake",
 } as const
+
+export const priorityAreas = [
+  "madipakkam",
+  "medavakkam",
+  "velachery",
+  "nanganallur",
+  "pallikaranai",
+  "keelkattalai",
+  "adambakkam",
+  "kovilambakkam",
+  "adyar",
+  "thiruvanmiyur",
+  "sholinganallur",
+  "perungudi",
+  "thoraipakkam",
+  "tambaram",
+  "chromepet",
+  "selaiyur",
+  "guindy",
+  "anna-nagar",
+  "porur",
+  "t-nagar",
+  "mylapore",
+  "besant-nagar",
+  "omr",
+  "ecr",
+] as const
+
+export const systemPackages = [
+  {
+    kw: "2 kW",
+    billRange: "₹2,000 – ₹3,500 / 2 months",
+    unitsPerMonth: "~240 units / month",
+    roofArea: "~160 – 200 sq. ft.",
+    beforeSubsidy: "₹1.30 – ₹1.55 Lakh",
+    subsidy: "₹60,000",
+    netCost: "₹70,000 – ₹95,000",
+    idealFor: "2 BHK homes without heavy AC load",
+  },
+  {
+    kw: "3 kW",
+    billRange: "₹3,500 – ₹6,000 / 2 months",
+    unitsPerMonth: "~360 units / month",
+    roofArea: "~240 – 300 sq. ft.",
+    beforeSubsidy: "₹1.80 – ₹2.15 Lakh",
+    subsidy: "₹78,000",
+    netCost: "₹1.02 – ₹1.37 Lakh",
+    idealFor: "Most Chennai 3 BHK independent houses (1–2 ACs)",
+  },
+  {
+    kw: "5 kW",
+    billRange: "₹6,500 – ₹11,000 / 2 months",
+    unitsPerMonth: "~600 units / month",
+    roofArea: "~400 – 480 sq. ft.",
+    beforeSubsidy: "₹2.85 – ₹3.35 Lakh",
+    subsidy: "₹78,000",
+    netCost: "₹2.07 – ₹2.57 Lakh",
+    idealFor: "Larger homes & villas with 2–3 ACs or EV charging",
+  },
+] as const
 
 export const nav = [
   { href: "/about", label: "About" },
@@ -200,23 +264,31 @@ export const maintenanceChecks: { title: string; points: string[] }[] = [
 
 export const faqs = [
   {
+    q: "How much PM Surya Ghar subsidy can Chennai homeowners get?",
+    a: "Under the central PM Surya Ghar Muft Bijli Yojana, eligible residential grid-tied plants using Made-in-India DCR solar panels receive ₹30,000 for 1 kW, ₹60,000 for 2 kW, and ₹78,000 for 3 kW and above. ZeroEB handles the portal filing and supporting TANGEDCO/TNPDCL documentation.",
+  },
+  {
+    q: "How much terrace space is needed for a 2 kW, 3 kW, or 5 kW solar system?",
+    a: "Allow roughly 80–100 sq. ft. of shadow-free terrace per kW: around 160–200 sq. ft. for 2 kW, 240–300 sq. ft. for 3 kW, and 400–480 sq. ft. for 5 kW. During our free site visit from Madipakkam, we leave space around your water tank, stair head, and parapet shade.",
+  },
+  {
     q: "How do I know what system size I need?",
-    a: "We review your electricity consumption, roof space, shading, and future energy needs during a site survey. Capacity comes from the units you use while the sun is up, not from counting air conditioners.",
+    a: "We review your bi-monthly TANGEDCO/TNPDCL electricity consumption, roof space, shading, and future energy needs during a site survey. As a thumb rule in Chennai, 1 kW generates roughly 4 units per day (120 units/month).",
   },
   {
     q: "Will solar work during Chennai’s monsoon season?",
-    a: "Production varies with sunlight, but a well-designed system continues to generate through the year. We size the plant with local weather, heat, and shade in mind.",
+    a: "Production varies with cloud cover, but a well-designed system continues to generate through the year. We size the plant and use corrosion-resistant elevated or flush mounting built for Chennai heat, rain, and coastal wind.",
   },
   {
-    q: "How long does a residential installation take?",
-    a: "Timing depends on system size, roof condition, and approvals. After the survey, most residential plants are installed and commissioned by the same local team.",
+    q: "How long does a residential installation and net metering take?",
+    a: "Physical rooftop installation typically takes 1–3 days once materials arrive. Complete commissioning with TANGEDCO/TNPDCL bidirectional net-meter approval usually completes within a few weeks depending on local section office scheduling.",
   },
   {
     q: "Do I lose my EB connection?",
-    a: "No. A typical home plant is grid-tied. Daytime use is served by the panels first. After sunset, and during a power cut on an on-grid inverter, the EB line still supplies the home.",
+    a: "No. A typical home plant is grid-tied. Daytime use is served by the panels first, surplus units export to the EB grid via net metering, and after sunset the EB line supplies the home seamlessly.",
   },
   {
     q: "Do you provide support after installation?",
-    a: "Yes. ZeroEB stays available for guidance, panel cleaning, and maintenance once the plant is operating. The office is in Madipakkam.",
+    a: "Yes. ZeroEB stays available from our Madipakkam office on Medavakkam Main Road for generation checks, panel cleaning, and annual maintenance contracts after switch-on.",
   },
 ] as const

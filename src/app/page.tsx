@@ -1,18 +1,50 @@
+import type { Metadata } from "next"
 import { Image } from "@/components/image"
 import Link from "next/link"
 import { EnquiryForm } from "@/components/enquiry-form"
+import { PackageTable } from "@/components/package-table"
 import { Container, SectionHeading } from "@/components/section"
+import { SolarCalculator } from "@/components/solar-calculator"
 import { areas, posts, work } from "@/lib/content"
 import { faqs, reviews, site } from "@/lib/site"
 
-const featured = ["madipakkam", "medavakkam", "velachery", "adyar", "tambaram", "anna-nagar", "porur", "sholinganallur"]
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+}
+
+const featured = [
+  "madipakkam",
+  "medavakkam",
+  "velachery",
+  "nanganallur",
+  "pallikaranai",
+  "keelkattalai",
+  "adyar",
+  "tambaram",
+  "anna-nagar",
+  "porur",
+  "sholinganallur",
+]
 
 const steps = [
-  { n: "01", title: "Connect", text: "Tell us about your home and the electricity bill." },
-  { n: "02", title: "Site visit", text: "We measure roof space, shade, and the path the cables can take." },
-  { n: "03", title: "Proposal", text: "A clear plant recommendation, written after the terrace is seen." },
-  { n: "04", title: "Installation", text: "The same local team installs, tests, and commissions the plant." },
+  { n: "01", title: "Free roof survey", text: "Our Madipakkam team checks shadow-free terrace area, slab strength, and your EB bills." },
+  { n: "02", title: "Custom plant quote", text: "Itemised 2 kW, 3 kW, or 5 kW proposal with DCR panels, inverter, and PM Surya Ghar subsidy math." },
+  { n: "03", title: "Neat installation", text: "The same local crew builds the mounting structure, completes AC/DC wiring, earthing, and testing." },
+  { n: "04", title: "Net meter & subsidy", text: "We handle TANGEDCO/TNPDCL net-metering paperwork and PM Surya Ghar subsidy filing up to ₹78,000." },
 ]
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.a,
+    },
+  })),
+}
 
 export default function HomePage() {
   const places = featured
@@ -21,41 +53,47 @@ export default function HomePage() {
 
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
       <section className="bg-cream">
         <Container className="grid items-center gap-10 py-14 lg:grid-cols-[1.05fr_0.95fr] lg:py-20">
           <div>
             <p className="text-[0.72rem] font-bold tracking-[0.16em] text-green uppercase">
-              Chennai & Madipakkam
+              Madipakkam · Chennai Residential Solar Installers
             </p>
-            <h1 className="mt-3 max-w-[14ch] font-serif text-[clamp(2.4rem,5vw,4rem)] leading-[1.08] font-semibold tracking-tight text-navy">
-              Solar installation in Chennai.
+            <h1 className="mt-3 max-w-[16ch] font-serif text-[clamp(2.3rem,4.8vw,3.8rem)] leading-[1.08] font-semibold tracking-tight text-navy">
+              Rooftop solar installers in Chennai &amp; Madipakkam.
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-[#3c4d5c]">
-              ZeroEB designs and installs rooftop solar for Chennai homes, so you can generate power and take control of the electricity bill. The first visit is free.
+              ZeroEB designs and installs complete grid-tied rooftop solar systems for Chennai homes—including Made-in-India DCR panels, PM Surya Ghar subsidy up to ₹78,000, and TANGEDCO net metering.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
-              <Link href="/quote" className="inline-flex h-12 items-center bg-navy px-5 text-sm font-semibold text-white hover:bg-green">
-                Free consultation
-              </Link>
+              <a href="#quote-form" className="inline-flex h-12 items-center bg-navy px-5 text-sm font-semibold text-white hover:bg-green">
+                Get Free Home Survey
+              </a>
               <a href={`tel:${site.phones[0].tel}`} className="inline-flex h-12 items-center border border-[#b8c4d0] bg-white px-5 text-sm font-semibold text-navy hover:border-navy">
                 Call {site.phones[0].display}
               </a>
             </div>
-            <p className="mt-6 text-sm font-semibold text-navy">25+ year panel performance warranty · No-obligation site assessment</p>
+            <p className="mt-6 text-sm font-semibold text-navy">
+              5.0★ Google-rated in Madipakkam · 25+ year panel warranty · End-to-end subsidy support
+            </p>
           </div>
           <div className="relative">
             <div className="relative aspect-[4/3] overflow-hidden bg-navy">
               <Image
                 src="/media/residential-solar-terrace-hero.jpg"
-                alt="Rooftop solar array on a residential terrace in Chennai"
+                alt="Rooftop solar panel installation by ZeroEB on a residential terrace in Chennai"
                 fill
                 priority
                 className="object-cover"
                 sizes="(min-width: 1024px) 520px, 100vw"
               />
             </div>
-            <p className="absolute right-4 bottom-4 max-w-[16rem] bg-navy/90 px-3 py-2 text-xs font-semibold tracking-wide text-white">
-              Powering homes across Chennai & Madipakkam
+            <p className="absolute right-4 bottom-4 max-w-[17rem] bg-navy/90 px-3 py-2 text-xs font-semibold tracking-wide text-white">
+              Madipakkam Office · Serving All Chennai Homes
             </p>
           </div>
         </Container>
@@ -64,9 +102,9 @@ export default function HomePage() {
       <section className="border-b border-line">
         <Container className="grid gap-8 py-12 md:grid-cols-3">
           {[
-            ["Lower monthly bills", "Generate your own electricity and depend less on rising grid costs."],
-            ["Built for your roof", "Every system is designed around the home’s consumption, space, and shade."],
-            ["A local team after switch-on", "The Madipakkam crew that surveys the terrace is the crew you can call later."],
+            ["Cut EB bills up to 90%", "Generate ~120 units per kW every month and offset your bi-monthly TANGEDCO/TNPDCL slab charges."],
+            ["Turnkey subsidy & net metering", "We manage PM Surya Ghar portal registration, DCR panel compliance, and EB bidirectional meter approval."],
+            ["Local Madipakkam team", "Visit our Medavakkam Main Road office opposite Kumaran Theatre—the crew that installs stays available after switch-on."],
           ].map(([title, text]) => (
             <div key={title}>
               <h2 className="font-serif text-2xl text-navy">{title}</h2>
@@ -79,23 +117,35 @@ export default function HomePage() {
       <section className="py-16 md:py-20">
         <Container>
           <SectionHeading
-            eyebrow="From first look to first light"
-            title="Simple solar for a Chennai home."
-            lede="A full plant, labour-only fitting if you already bought the equipment, and care after the system is live."
+            eyebrow="Our solar services"
+            title="Complete rooftop solar for a Chennai home."
+            lede="Full turnkey plants with subsidy paperwork, labour-only fitting if you already own the equipment, and scheduled panel maintenance."
           />
           <div className="mt-10 grid gap-4 md:grid-cols-3">
             {[
-              ["/solar-installation-chennai", "Rooftop solar installation", "Grid-tied plants designed for Chennai residences, including the subsidy paperwork for eligible homes."],
-              ["/installation-services", "Labour-only installation", "From ₹3,000 per kW when the panels and inverter are already yours. Civil work through commissioning."],
-              ["/panel-cleaning", "Cleaning & maintenance", "Panel cleaning priced per kW, and an annual contract that saves 25% on every visit."],
+              ["/solar-installation-chennai", "Turnkey rooftop solar installation", "2 kW to 10 kW grid-tied plants for Chennai residences, including DCR modules and PM Surya Ghar subsidy filing."],
+              ["/installation-services", "Labour-only installation", "From ₹3,000 per kW when the panels and inverter are already yours. Civil work, mounting, wiring, and commissioning."],
+              ["/panel-cleaning", "Cleaning & annual maintenance", "Per-kW foam wash and a 15-point electrical safety inspection, with 25% savings on annual maintenance contracts."],
             ].map(([href, title, text]) => (
               <Link key={href} href={href} className="border border-line p-6 hover:border-navy">
                 <h3 className="text-lg font-semibold text-navy">{title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{text}</p>
-                <p className="mt-4 text-sm font-semibold text-green">See this service</p>
+                <p className="mt-4 text-sm font-semibold text-green">See this service →</p>
               </Link>
             ))}
           </div>
+        </Container>
+      </section>
+
+      <section className="border-y border-line bg-cream py-16 md:py-20">
+        <Container className="space-y-10">
+          <SectionHeading
+            eyebrow="Solar cost & subsidy in Chennai"
+            title="Popular home solar systems after PM Surya Ghar subsidy."
+            lede="Compare typical 2 kW, 3 kW, and 5 kW plants for Chennai homes, or calculate your exact size from your bi-monthly EB bill."
+          />
+          <PackageTable areaName="Chennai" />
+          <SolarCalculator quoteHref="#quote-form" areaLabel="Chennai & Madipakkam" />
         </Container>
       </section>
 
@@ -103,7 +153,7 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="How a plant gets built"
-            title="Four steps, and the figure comes after the roof is seen."
+            title="Four clear steps from terrace visit to grid switch-on."
             light
           />
           <ol className="mt-10 grid gap-6 md:grid-cols-4">
@@ -118,13 +168,13 @@ export default function HomePage() {
         </Container>
       </section>
 
-      <section className="py-16 md:py-20">
+      <section id="quote-form" className="py-16 md:py-20">
         <Container className="grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <SectionHeading
               eyebrow="Subsidy"
               title="Up to ₹78,000 for eligible homes."
-              lede="We help with the application and supporting documents. The amount and the approval follow the current government scheme. It is a separate line, not a discount already baked into a quote."
+              lede="We help with the PM Surya Ghar application and supporting documents. The amount and the approval follow current government rules—shown as a clear line item on your written quote."
             />
             <Link href="/blog/ndcr-vs-dcr-solar-panels" className="mt-6 inline-block text-sm font-semibold text-green underline underline-offset-4">
               Why DCR modules matter for that subsidy
@@ -133,7 +183,7 @@ export default function HomePage() {
           <div className="border border-line bg-cream p-6 md:p-8">
             <p className="text-[0.72rem] font-bold tracking-[0.16em] text-green uppercase">Get a free solar quote</p>
             <h2 className="mt-2 font-serif text-3xl text-navy">Tell us about the bill.</h2>
-            <p className="mt-2 mb-6 text-sm text-muted-foreground">We will call you. Nothing is ordered from this form.</p>
+            <p className="mt-2 mb-6 text-sm text-muted-foreground">We will call you to schedule a free roof visit. Nothing is ordered from this form.</p>
             <EnquiryForm
               source="quote"
               submitLabel="Get my free quote"
@@ -141,8 +191,8 @@ export default function HomePage() {
               fields={[
                 { name: "name", label: "Your name", required: true, placeholder: "Name" },
                 { name: "phone", label: "Phone number", type: "tel", required: true, placeholder: "+91 98765 43210" },
-                { name: "location", label: "Your area", required: true, placeholder: "e.g. Madipakkam" },
-                { name: "message", label: "Electricity bill", type: "textarea", required: true, placeholder: "Approximate monthly bill or your question" },
+                { name: "location", label: "Your area", required: true, placeholder: "e.g. Madipakkam, Velachery" },
+                { name: "message", label: "Electricity bill", type: "textarea", required: true, placeholder: "Approximate 2-month EB bill or your question" },
               ]}
             />
           </div>
@@ -151,10 +201,20 @@ export default function HomePage() {
 
       <section className="border-y border-line bg-cream py-16">
         <Container>
-          <SectionHeading
-            eyebrow="Google reviews"
-            title="5.0 from 40 reviews at Zero EB, Madipakkam."
-          />
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <SectionHeading
+              eyebrow="Google reviews"
+              title="5.0★ rated by homeowners at Zero EB, Madipakkam."
+            />
+            <a
+              href={site.gbpUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="text-sm font-semibold text-green underline underline-offset-4"
+            >
+              Read reviews on Google Maps →
+            </a>
+          </div>
           <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {reviews.map((review) => (
               <figure key={review.name} className="bg-white p-5">
@@ -171,7 +231,7 @@ export default function HomePage() {
         <Container>
           <div className="flex flex-wrap items-end justify-between gap-4">
             <SectionHeading eyebrow="Our work" title="Roofs we have already finished." />
-            <Link href="/our-work" className="text-sm font-semibold text-green">All projects</Link>
+            <Link href="/our-work" className="text-sm font-semibold text-green">All {work.length} projects →</Link>
           </div>
           <div className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-4">
             {work.slice(0, 8).map((photo) => (
@@ -187,17 +247,17 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Where we work"
-            title="From the Madipakkam office, across Chennai."
-            lede="South Chennai is closest. The same team also installs in Anna Nagar, Porur, Ambattur, and along OMR."
+            title="From our Madipakkam office, across Chennai."
+            lede="Fastest response across South Chennai—Madipakkam, Medavakkam, Velachery, Nanganallur, Pallikaranai, and Tambaram—plus Anna Nagar, Porur, and OMR."
           />
           <div className="mt-8 flex flex-wrap gap-2">
             {places.map((place) => (
               <Link key={place.slug} href={`/areas/${place.slug}`} className="border border-line bg-white px-3 py-2 text-sm font-semibold text-navy hover:border-navy">
-                {place.name}
+                Solar in {place.name}
               </Link>
             ))}
             <Link href="/areas" className="px-3 py-2 text-sm font-semibold text-green">
-              All {areas.length} localities
+              All {areas.length} localities →
             </Link>
           </div>
         </Container>

@@ -5,9 +5,10 @@ import { Container } from "@/components/section"
 import { excerpt, posts } from "@/lib/content"
 
 export const metadata: Metadata = {
-  title: "Solar guides",
+  title: "Solar Guides for Chennai & Madipakkam Homeowners",
   description:
-    "Practical solar guides for Chennai homeowners from ZeroEB, including panel maintenance, what installation costs in 2026, and when the TANGEDCO bill changes.",
+    "Practical solar guides for Chennai homeowners from ZeroEB, including panel maintenance, PM Surya Ghar subsidy, installation costs, and TANGEDCO net metering.",
+  alternates: { canonical: "/blog/" },
 }
 
 export default function BlogPage() {

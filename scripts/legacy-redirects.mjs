@@ -47,6 +47,7 @@ function writeRedirect(relativePath, destination) {
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex, follow">
 <link rel="canonical" href="${absolute}">
 <meta http-equiv="refresh" content="0; url=${target}">
 <title>Redirecting to ZeroEB</title>

@@ -4,6 +4,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Container } from "@/components/section"
 import { getPost, posts, prefixRootHtml, relatedPosts } from "@/lib/content"
+import { site } from "@/lib/site"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -18,7 +19,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: post.title,
     description: post.description,
-    openGraph: { images: [post.image] },
+    alternates: { canonical: `/blog/${post.slug}/` },
+    openGraph: {
+      title: post.title,
+      description: post.description,
+      url: `${site.url}/blog/${post.slug}/`,
+      type: "article",
+      images: [post.image],
+    },
   }
 }
 
@@ -27,9 +35,38 @@ export default async function ArticlePage({ params }: Props) {
   const post = getPost(slug)
   if (!post) notFound()
   const related = relatedPosts(post.slug)
+  const parsedDate = Date.parse(post.date)
+  const isoDate = Number.isNaN(parsedDate) ? undefined : new Date(parsedDate).toISOString().slice(0, 10)
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline: post.title,
+        description: post.description,
+        image: `${site.url}${post.image}`,
+        ...(isoDate ? { datePublished: isoDate, dateModified: isoDate } : {}),
+        author: { "@type": "Organization", name: site.legalName, url: site.url },
+        publisher: { "@id": `${site.url}/#localbusiness` },
+        mainEntityOfPage: `${site.url}/blog/${post.slug}/`,
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${site.url}/` },
+          { "@type": "ListItem", position: 2, name: "Blog", item: `${site.url}/blog/` },
+          { "@type": "ListItem", position: 3, name: post.title, item: `${site.url}/blog/${post.slug}/` },
+        ],
+      },
+    ],
+  }
 
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
       <article>
         <Container className="py-12 md:py-16">
           <nav className="text-sm text-muted-foreground">

@@ -3,9 +3,10 @@ import Link from "next/link"
 import { Container } from "@/components/section"
 
 export const metadata: Metadata = {
-  title: "Solar services in Chennai",
+  title: "Solar Services in Chennai & Madipakkam",
   description:
-    "Residential solar plants, site survey and design, labour-only installation, and maintenance for homes in Chennai and Madipakkam.",
+    "Residential rooftop solar installation, PM Surya Ghar subsidy filing, TANGEDCO net metering, labour-only fitting, and panel maintenance in Chennai and Madipakkam.",
+  alternates: { canonical: "/services/" },
 }
 
 const services = [

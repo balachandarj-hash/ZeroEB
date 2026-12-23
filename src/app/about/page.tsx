@@ -4,9 +4,10 @@ import { Container, SectionHeading } from "@/components/section"
 import { site } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "About ZeroEB",
+  title: "About ZeroEB — Madipakkam Residential Solar Installers",
   description:
-    "ZeroEB is a Madipakkam solar installer for Chennai homes. Honest sizing, careful workmanship, and a team you can call after switch-on.",
+    "ZeroEB is a Madipakkam solar installer for Chennai homes. Honest sizing, careful workmanship, PM Surya Ghar subsidy support, and a team you can call after switch-on.",
+  alternates: { canonical: "/about/" },
 }
 
 const principles = [

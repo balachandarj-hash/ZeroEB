@@ -11,9 +11,10 @@ import {
 import { cleaningTiers, maintenanceChecks } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "Solar panel cleaning in Chennai",
+  title: "Solar Panel Cleaning & Maintenance in Chennai",
   description:
-    "Solar panel cleaning and maintenance in Chennai. Priced per kW, with an annual contract that saves 25% and a full system inspection.",
+    "Solar panel cleaning and maintenance in Chennai. Priced per kW, with an annual contract that saves 25% and a full 15-point system inspection.",
+  alternates: { canonical: "/panel-cleaning/" },
 }
 
 export default function CleaningPage() {

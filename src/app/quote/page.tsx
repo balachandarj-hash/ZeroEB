@@ -3,9 +3,12 @@ import { EnquiryForm } from "@/components/enquiry-form"
 import { Container } from "@/components/section"
 
 export const metadata: Metadata = {
-  title: "Free solar quote",
-  description: "Request a free rooftop solar quote from ZeroEB in Madipakkam. Tell us your area and your electricity bill.",
+  title: "Free Rooftop Solar Quote in Chennai & Madipakkam",
+  description: "Request a free rooftop solar quote and site visit from ZeroEB in Madipakkam, Chennai. Calculate PM Surya Ghar subsidy up to ₹78,000.",
+  alternates: { canonical: "/quote/" },
 }
+
+import { SolarCalculator } from "@/components/solar-calculator"
 
 export default function QuotePage() {
   return (
@@ -18,12 +21,12 @@ export default function QuotePage() {
               A figure after the roof is seen.
             </h1>
             <p className="mt-4 text-lg leading-relaxed text-[#3c4d5c]">
-              Tell us the area and a rough monthly bill. We will call to arrange a free visit. A payback year is not printed until someone has stood on the terrace.
+              Tell us the area and a rough 2-month EB bill. Our Madipakkam team will call to arrange a free terrace visit before writing a custom plant proposal.
             </p>
             <ul className="mt-6 space-y-2 text-sm text-ink">
-              <li>Bring a recent EB bill, and a year of statements if you have them.</li>
-              <li>Eligible homes can receive up to ₹78,000 in subsidy, subject to scheme rules.</li>
-              <li>If you already own the equipment, say so. Labour starts at ₹3,000 per kW.</li>
+              <li>Share a recent TANGEDCO/TNPDCL bill to size your 2 kW, 3 kW, or 5 kW plant accurately.</li>
+              <li>Eligible homes receive up to ₹78,000 central PM Surya Ghar subsidy with Made-in-India DCR panels.</li>
+              <li>If you already own the equipment, let us know—labour-only installation starts at ₹3,000 per kW.</li>
             </ul>
           </div>
           <div className="border border-line bg-white p-6">
@@ -35,10 +38,15 @@ export default function QuotePage() {
                 { name: "name", label: "Your name", required: true, placeholder: "Name" },
                 { name: "phone", label: "Phone number", type: "tel", required: true, placeholder: "+91 98765 43210" },
                 { name: "location", label: "Your area", required: true, placeholder: "e.g. Madipakkam" },
-                { name: "message", label: "Tell us about your electricity bill", type: "textarea", required: true, placeholder: "Approximate monthly bill or your question" },
+                { name: "message", label: "Tell us about your electricity bill", type: "textarea", required: true, placeholder: "Approximate 2-month EB bill or your question" },
               ]}
             />
           </div>
+        </Container>
+      </section>
+      <section className="py-14">
+        <Container>
+          <SolarCalculator quoteHref="#field-name" areaLabel="Chennai & Madipakkam" />
         </Container>
       </section>
     </main>

@@ -4,8 +4,9 @@ import { Container } from "@/components/section"
 import { areas } from "@/lib/content"
 
 export const metadata: Metadata = {
-  title: "Solar installation areas in Chennai",
-  description: "ZeroEB installs rooftop solar across Chennai from the Madipakkam office. Find your locality.",
+  title: "Solar Installation Areas in Chennai",
+  description: "ZeroEB installs rooftop solar across Chennai from our Madipakkam office. Find your Chennai locality for a free roof survey.",
+  alternates: { canonical: "/areas/" },
 }
 
 export default function AreasPage() {

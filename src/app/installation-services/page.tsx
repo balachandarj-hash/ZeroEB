@@ -3,9 +3,10 @@ import { EnquiryForm } from "@/components/enquiry-form"
 import { Container, SectionHeading } from "@/components/section"
 
 export const metadata: Metadata = {
-  title: "Solar panel installation services in Chennai",
+  title: "Solar Panel Installation Services in Chennai (Labour-Only)",
   description:
     "Labour-only solar installation in Chennai from ₹3,000 per kW. Civil work, mounting, wiring, testing, and commissioning when you already own the panels and inverter.",
+  alternates: { canonical: "/installation-services/" },
 }
 
 const included = [
