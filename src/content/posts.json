@@ -1,5 +1,105 @@
 [
   {
+    "slug": "3kw-vs-5kw-on-grid-solar-chennai-summer-ac",
+    "title": "3 kW vs 5 kW On-Grid Solar for Chennai Summer AC Usage",
+    "description": "Compare 3 kW and 5 kW residential on-grid solar systems in Chennai and Madipakkam—summer AC units, terrace sq. ft., PM Surya Ghar ₹78,000 subsidy, and net cost.",
+    "category": "Buyer guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/cool-january-vs-april-noon-chennai.jpg",
+    "date": "23 December 2026",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Between April and August, a single bedroom AC running overnight in Madipakkam or Velachery pushes most 3 BHK households into the higher TNPDCL bi-monthly tariff slabs. Choosing between a 3 kW and a 5 kW residential on-grid plant comes down to your annual unit curve, available shadow-free terrace space, and how many ACs run together."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/cool-january-vs-april-noon-chennai.jpg",
+        "alt": "Residential rooftop solar array in Chennai operating under peak midday sun"
+      },
+      {
+        "type": "h2",
+        "text": "Monthly units and Chennai AC load"
+      },
+      {
+        "type": "p",
+        "html": "Across Chennai, 1 kW of grid-tied rooftop solar averages roughly 4 units per day (about 120 units/month). A <strong>3 kW on-grid system</strong> generates around <strong>360 units/month</strong> (720 units per 2-month TANGEDCO/TNPDCL billing cycle), which comfortably covers lights, fans, fridge, washing machine, and one bedroom AC for a 3 BHK independent home."
+      },
+      {
+        "type": "p",
+        "html": "A <strong>5 kW on-grid system</strong> produces roughly <strong>600 units/month</strong> (1,200 units bi-monthly). That fits larger independent houses or villas running 2–3 inverter ACs, work-from-home daytime cooling, or home EV charging."
+      },
+      {
+        "type": "h2",
+        "text": "Terrace space and PM Surya Ghar subsidy difference"
+      },
+      {
+        "type": "p",
+        "html": "A 3 kW array needs roughly 240–300 sq. ft. of shadow-free concrete terrace, leaving room around your overhead water tank and stair head. A 5 kW array needs around 400–480 sq. ft. Under the central PM Surya Ghar scheme using Made-in-India DCR modules, the maximum residential subsidy is capped at <strong>₹78,000</strong> for 3 kW and above—meaning both 3 kW and 5 kW receive the exact same ₹78,000 subsidy."
+      },
+      {
+        "type": "note",
+        "html": "<strong>Do not oversize onto a shaded edge.</strong> A clean 3 kW array in full sun outperforms a 5 kW layout cramped behind parapet or neighbour-wall shade. Compare indicative system packages on our <a href=\"/solar-installation-chennai/\">Chennai solar installation page</a> or <a href=\"/areas/madipakkam/\">Madipakkam local guide</a>."
+      },
+      {
+        "type": "h2",
+        "text": "Quick sizing check before a site visit"
+      },
+      {
+        "type": "p",
+        "html": "Check your last six bi-monthly EB bills rather than only May's peak bill. Use the interactive calculator on our <a href=\"/quote/\">free solar quote page</a> to estimate your kW size and post-subsidy net cost, then book a free terrace survey from our Madipakkam office."
+      }
+    ]
+  },
+  {
+    "slug": "tnpdcl-6000-eb-bill-solar-payback-chennai",
+    "title": "Real Payback Math for a ₹6,000 Bi-Monthly TNPDCL Bill in Chennai",
+    "description": "See what a ₹6,000 bi-monthly TANGEDCO/TNPDCL electricity bill looks like after installing a 3 kW residential on-grid solar plant with PM Surya Ghar subsidy.",
+    "category": "Cost & subsidy",
+    "minutes": "6 min read",
+    "image": "/media/blog/generation-estimate-tablet.jpg",
+    "date": "23 December 2026",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "When a Chennai homeowner pays around ₹6,000 every two months on their domestic TNPDCL (TANGEDCO) bill, annual electricity spending sits near ₹36,000—and rises further during peak summer months. Here is the straightforward payback math without inflated brochure assumptions."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/generation-estimate-tablet.jpg",
+        "alt": "Solar generation and electricity bill savings calculation for a Chennai home"
+      },
+      {
+        "type": "h2",
+        "text": "Matching a ₹6,000 bill to system size"
+      },
+      {
+        "type": "p",
+        "html": "A ₹6,000 bi-monthly domestic bill in Tamil Nadu typically reflects ~650 to 750 units across two months (roughly 325 to 375 units/month). A <strong>3 kW on-grid rooftop solar plant</strong> in Chennai generates around <strong>360 units/month</strong> (~720 units every two months), matching that consumption closely under net metering."
+      },
+      {
+        "type": "h2",
+        "text": "Net cost after ₹78,000 PM Surya Ghar subsidy"
+      },
+      {
+        "type": "p",
+        "html": "Indicative turnkey pricing for a 3 kW residential DCR on-grid system in Chennai typically falls around ₹1.80–₹2.15 Lakh before subsidy depending on elevated structure height and module/inverter tier. After the <strong>₹78,000</strong> central PM Surya Ghar subsidy is credited, the net out-of-pocket cost sits around <strong>₹1.02–₹1.37 Lakh</strong>."
+      },
+      {
+        "type": "h2",
+        "text": "What stays on your EB bill—and realistic payback"
+      },
+      {
+        "type": "p",
+        "html": "On-grid net metering offsets your energy consumption units, while small fixed/network charges remain on the TNPDCL bill. Saving roughly ₹2,700–₹3,100 per month (₹32,000–₹37,000/year) puts realistic simple payback around <strong>3.5 to 4.5 years</strong>—followed by 20+ years of low-cost solar generation when panels are cleaned regularly."
+      },
+      {
+        "type": "note",
+        "html": "<strong>Verify with your own 12-month EB history.</strong> Run your exact bi-monthly bill through our <a href=\"/solar-installation-chennai/\">Chennai solar calculator</a> or visit our Madipakkam office—details on our <a href=\"/areas/madipakkam/\">Madipakkam solar page</a> and <a href=\"/quote/\">free quote form</a>."
+      }
+    ]
+  },
+  {
     "slug": "do-not-cover-panels-with-a-tarpaulin",
     "title": "Do Not Cover Solar Panel Installation in Chennai with a Tarpaulin",
     "description": "A tarpaulin over solar panel installation in Chennai or Madipakkam holds heat, traps water, and is the wrong way to face a storm.",

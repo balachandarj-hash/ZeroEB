@@ -5,6 +5,7 @@ import { EnquiryForm } from "@/components/enquiry-form"
 import { PackageTable } from "@/components/package-table"
 import { Container, SectionHeading } from "@/components/section"
 import { SolarCalculator } from "@/components/solar-calculator"
+import { TamilSummary } from "@/components/tamil-summary"
 import { areas, posts, work } from "@/lib/content"
 import { faqs, reviews, site } from "@/lib/site"
 
@@ -259,6 +260,9 @@ export default function HomePage() {
             <Link href="/areas" className="px-3 py-2 text-sm font-semibold text-green">
               All {areas.length} localities →
             </Link>
+          </div>
+          <div className="mt-10">
+            <TamilSummary />
           </div>
         </Container>
       </section>

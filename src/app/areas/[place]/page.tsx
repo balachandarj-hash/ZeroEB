@@ -5,6 +5,7 @@ import { notFound } from "next/navigation"
 import { PackageTable } from "@/components/package-table"
 import { Container, SectionHeading } from "@/components/section"
 import { SolarCalculator } from "@/components/solar-calculator"
+import { TamilSummary } from "@/components/tamil-summary"
 import { areas, getArea, work } from "@/lib/content"
 import { faqs, site } from "@/lib/site"
 
@@ -170,28 +171,50 @@ export default async function AreaPage({ params }: Props) {
       </section>
 
       <section className="border-t border-line bg-cream py-14">
-        <Container className="max-w-3xl">
-          <SectionHeading eyebrow="FAQs" title={`Solar questions for ${area.name} homeowners.`} />
-          <div className="mt-6 divide-y divide-line">
-            {localFaqs.map((item) => (
-              <details key={item.q} className="py-4">
-                <summary className="cursor-pointer font-semibold text-navy">{item.q}</summary>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.a}</p>
-              </details>
-            ))}
+        <Container className="space-y-10">
+          <div className="max-w-3xl">
+            <SectionHeading eyebrow="FAQs" title={`Solar questions for ${area.name} homeowners.`} />
+            <div className="mt-6 divide-y divide-line">
+              {localFaqs.map((item) => (
+                <details key={item.q} className="py-4">
+                  <summary className="cursor-pointer font-semibold text-navy">{item.q}</summary>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.a}</p>
+                </details>
+              ))}
+            </div>
           </div>
+          <TamilSummary areaName={`${area.name}, சென்னை`} />
         </Container>
       </section>
 
       <section className="border-t border-line py-12">
-        <Container>
-          <h2 className="font-serif text-2xl text-navy">Nearby localities</h2>
-          <div className="mt-4 flex flex-wrap gap-2">
-            {nearby.map((item) => (
-              <Link key={item.slug} href={`/areas/${item.slug}`} className="border border-line bg-white px-3 py-2 text-sm font-semibold text-navy hover:border-navy">
-                Solar in {item.name}
+        <Container className="space-y-6">
+          <div>
+            <h2 className="font-serif text-2xl text-navy">Chennai &amp; Madipakkam Solar Guides</h2>
+            <div className="mt-3 flex flex-wrap gap-4 text-sm font-semibold">
+              <Link href="/areas/madipakkam/" className="text-green underline underline-offset-4">
+                ZeroEB Madipakkam Office &amp; Solar Guide
               </Link>
-            ))}
+              <Link href="/solar-installation-chennai/" className="text-green underline underline-offset-4">
+                Chennai Turnkey Solar &amp; Calculator
+              </Link>
+              <Link href="/blog/3kw-vs-5kw-on-grid-solar-chennai-summer-ac/" className="text-green underline underline-offset-4">
+                3 kW vs 5 kW for Summer AC Usage
+              </Link>
+              <Link href="/blog/tnpdcl-6000-eb-bill-solar-payback-chennai/" className="text-green underline underline-offset-4">
+                ₹6,000 TNPDCL Bill Payback Math
+              </Link>
+            </div>
+          </div>
+          <div>
+            <h2 className="font-serif text-2xl text-navy">Nearby localities</h2>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {nearby.map((item) => (
+                <Link key={item.slug} href={`/areas/${item.slug}`} className="border border-line bg-white px-3 py-2 text-sm font-semibold text-navy hover:border-navy">
+                  Solar in {item.name}
+                </Link>
+              ))}
+            </div>
           </div>
         </Container>
       </section>

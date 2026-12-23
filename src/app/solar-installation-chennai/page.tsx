@@ -4,6 +4,7 @@ import Link from "next/link"
 import { PackageTable } from "@/components/package-table"
 import { Container, SectionHeading } from "@/components/section"
 import { SolarCalculator } from "@/components/solar-calculator"
+import { TamilSummary } from "@/components/tamil-summary"
 import { areas, work } from "@/lib/content"
 import { faqs, site } from "@/lib/site"
 
@@ -183,6 +184,17 @@ export default function ChennaiPage() {
               View Zero EB on Google Maps
             </a>
           </p>
+          <div className="mt-8 flex flex-wrap gap-4 text-sm font-semibold">
+            <Link href="/blog/3kw-vs-5kw-on-grid-solar-chennai-summer-ac/" className="text-green underline underline-offset-4">
+              Guide: 3 kW vs 5 kW for Chennai Summer AC Usage →
+            </Link>
+            <Link href="/blog/tnpdcl-6000-eb-bill-solar-payback-chennai/" className="text-green underline underline-offset-4">
+              Guide: Payback Math for a ₹6,000 Bi-Monthly TNPDCL Bill →
+            </Link>
+          </div>
+          <div className="mt-10">
+            <TamilSummary areaName="சென்னை" />
+          </div>
         </Container>
       </section>
 
