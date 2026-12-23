@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const area = getArea(place)
   if (!area) return { title: "Area" }
   return {
-    title: `Solar Installers & Rooftop Solar in ${area.name}, Chennai`,
-    description: `Looking for trusted solar installers in ${area.name}, Chennai? ZeroEB (Madipakkam) offers free roof surveys, PM Surya Ghar ₹78,000 subsidy support, and TANGEDCO net metering.`,
+    title: `Solar Company & Installers in ${area.name}, Chennai`,
+    description: `Looking for trusted solar companies in ${area.name}, Chennai? ZeroEB (Madipakkam) installs residential on-grid rooftop solar with PM Surya Ghar ₹78,000 subsidy and TANGEDCO net metering.`,
     alternates: { canonical: `/areas/${area.slug}/` },
   }
 }

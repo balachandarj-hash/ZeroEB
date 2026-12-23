@@ -67,7 +67,7 @@ export default function HomePage() {
               Rooftop solar installers in Chennai &amp; Madipakkam.
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-[#3c4d5c]">
-              ZeroEB designs and installs complete grid-tied rooftop solar systems for Chennai homes—including Made-in-India DCR panels, PM Surya Ghar subsidy up to ₹78,000, and TANGEDCO net metering.
+              ZeroEB is a dedicated residential on-grid solar company in Madipakkam, Chennai—handling roof surveys, Made-in-India DCR panels, PM Surya Ghar subsidy up to ₹78,000, and TANGEDCO net metering.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a href="#quote-form" className="inline-flex h-12 items-center bg-navy px-5 text-sm font-semibold text-white hover:bg-green">

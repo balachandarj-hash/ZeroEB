@@ -8,9 +8,9 @@ import { areas, work } from "@/lib/content"
 import { faqs, site } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "Solar Installers in Chennai | Turnkey Rooftop Solar & Subsidy",
+  title: "Solar Company & Installers in Chennai | On-Grid Rooftop Solar",
   description:
-    "Looking for trusted solar installers in Chennai? ZeroEB (Madipakkam) delivers turnkey rooftop solar installation, DCR panels, PM Surya Ghar ₹78,000 subsidy support, and TANGEDCO net metering.",
+    "Comparing solar companies in Chennai? ZeroEB (Madipakkam) is a residential on-grid solar installer offering DCR panels, PM Surya Ghar ₹78,000 subsidy support, and TANGEDCO net metering.",
   alternates: { canonical: "/solar-installation-chennai/" },
 }
 

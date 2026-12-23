@@ -33,11 +33,12 @@ export const metadata: Metadata = {
   keywords: [
     "solar installers in Chennai",
     "solar installers in Madipakkam",
-    "solar panel installation in Chennai",
-    "solar panel installation in Madipakkam",
-    "rooftop solar Chennai",
-    "PM Surya Ghar solar Chennai",
+    "solar companies in Chennai",
+    "solar companies in Madipakkam",
     "solar company in Madipakkam",
+    "residential on-grid solar Chennai",
+    "solar panel installation in Chennai",
+    "PM Surya Ghar solar Chennai",
   ],
   verification: {
     google: "DdSMsgeonWvllyTmrgQyPhElO56RCUtj90oqqxkdIzs",
@@ -75,6 +76,12 @@ const jsonLd = {
       email: site.email,
       priceRange: "₹₹",
       hasMap: site.gbpUrl,
+      knowsAbout: [
+        "Residential On-Grid Rooftop Solar Installation",
+        "PM Surya Ghar Muft Bijli Yojana Subsidy",
+        "TANGEDCO / TNPDCL Net Metering",
+        "DCR Solar Panels",
+      ],
       aggregateRating: {
         "@type": "AggregateRating",
         ratingValue: "5.0",
