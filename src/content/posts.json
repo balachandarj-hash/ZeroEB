@@ -1,5 +1,57 @@
 [
   {
+    "slug": "painting-the-terrace-after-solar-chennai",
+    "title": "Painting the Terrace after Solar Panel Installation in Chennai",
+    "description": "Terrace paint after solar panel installation in Chennai or Madipakkam must stay off the glass, the connectors, and the labels.",
+    "category": "Maintenance",
+    "minutes": "6 min read",
+    "image": "/media/blog/painting-the-terrace-after-solar-chennai.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Chennai leaves a terrace that people still want to paint. Paint is welcome on the bare slab. It is a defect on the glass, in a connector, or across a warning label."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/painting-the-terrace-after-solar-chennai.jpg",
+        "alt": "A painter working on a terrace parapet while solar panels stay covered only at the edges with care"
+      },
+      {
+        "type": "h2",
+        "text": "Mask the feet and keep the brush off the modules"
+      },
+      {
+        "type": "p",
+        "html": "Overspray on the coating is not “a bit of shade”. It is a permanent film. Solar panel installation in Madipakkam should be discussed with the painter before the tin is opened, not after a white mist has settled."
+      },
+      {
+        "type": "h2",
+        "text": "Do not unplug cables to make room"
+      },
+      {
+        "type": "p",
+        "html": "A painter who separates a connector to move a tin has created an electrical job. Cables stay mated."
+      },
+      {
+        "type": "h2",
+        "text": "Cool the surface first"
+      },
+      {
+        "type": "p",
+        "html": "Paint and sealant on a noon slab fail early. Morning work holds."
+      },
+      {
+        "type": "note",
+        "html": "<strong>Tell the painter the array is live.</strong> DC cables are not dead because the inverter is switched off at the AC board."
+      },
+      {
+        "type": "p",
+        "html": "Connectors stay mated. Cable care is covered in <a href=\"/blog/dc-cables-and-connectors-solar-installation-chennai\">DC cables and connectors</a>."
+      }
+    ],
+    "date": "27 December 2026"
+  },
+  {
     "slug": "sealant-check-before-monsoon-chennai",
     "title": "A Sealant Check before the Monsoon for Solar Panel Installation in Chennai",
     "description": "Before the northeast monsoon, solar panel installation in Chennai and Madipakkam needs a look at seals, clips, and drains. It is a short visit.",
