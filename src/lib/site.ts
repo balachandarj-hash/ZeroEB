@@ -27,6 +27,7 @@ export const site = {
     { label: "Google Maps", href: "https://share.google/k2gjid1M57H07E3FN" },
   ],
   gaId: "G-HM2L5ZZCHR",
+  metaPixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID || "",
   crmIntakeUrl: "https://zeroeb-crm-973629841015.us-east1.run.app/api/leads/intake",
 } as const
 
