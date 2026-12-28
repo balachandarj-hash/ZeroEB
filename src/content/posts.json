@@ -1,5 +1,57 @@
 [
   {
+    "slug": "conduit-route-sketch-solar-chennai",
+    "title": "Keep a Cable Sketch after Solar Panel Installation in Chennai",
+    "description": "Solar panel installation in Chennai or Madipakkam should leave a one-page sketch of the conduit route so the next electrician does not drill through it.",
+    "category": "Technical guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/conduit-route-sketch-solar-chennai.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Chennai hides its cables in conduit for good reasons. A year later a plumber or an electrician drills the same wall. Without a sketch, the drill finds the DC run."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/conduit-route-sketch-solar-chennai.jpg",
+        "alt": "A simple hand sketch of a solar cable route from terrace to inverter"
+      },
+      {
+        "type": "h2",
+        "text": "One page is enough"
+      },
+      {
+        "type": "p",
+        "html": "Mark the terrace entry, the drops, and the inverter wall. Solar panel installation in Madipakkam does not need a CAD drawing. It needs a photo of the open chase before it is plastered, plus arrows."
+      },
+      {
+        "type": "h2",
+        "text": "Put the page in the folder"
+      },
+      {
+        "type": "p",
+        "html": "The sketch lives with the invoice and the net-meter paper. A file that stays on the installer’s phone is not yours."
+      },
+      {
+        "type": "h2",
+        "text": "Tell the next tradesman"
+      },
+      {
+        "type": "p",
+        "html": "Before a new AC point or a loft tank pipe, show the page. Five minutes beats a damaged cable and a day without generation."
+      },
+      {
+        "type": "note",
+        "html": "<strong>If the chase was closed before you photographed it, ask for the route now.</strong> Memory is still fresh in the first month."
+      },
+      {
+        "type": "p",
+        "html": "What else goes in that folder is listed in <a href=\"/blog/documents-to-keep-after-solar-panel-installation-chennai\">documents to keep</a>."
+      }
+    ],
+    "date": "28 December 2026"
+  },
+  {
     "slug": "painting-the-terrace-after-solar-chennai",
     "title": "Painting the Terrace after Solar Panel Installation in Chennai",
     "description": "Terrace paint after solar panel installation in Chennai or Madipakkam must stay off the glass, the connectors, and the labels.",
