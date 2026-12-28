@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
   const staticRoutes: Array<{ path: string; priority: number }> = [
     { path: "", priority: 1.0 },
+    { path: "/solar-subsidy-chennai", priority: 0.95 },
     { path: "/solar-installation-chennai", priority: 0.95 },
     { path: "/services", priority: 0.85 },
     { path: "/quote", priority: 0.85 },
