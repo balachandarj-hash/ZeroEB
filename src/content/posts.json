@@ -1,5 +1,57 @@
 [
   {
+    "slug": "cable-ties-that-fail-in-the-sun-chennai",
+    "title": "Cable Ties after Solar Panel Installation in Chennai",
+    "description": "Ordinary nylon ties on solar panel installation in Chennai and Madipakkam go brittle in the sun. UV-stable ties, and a check each year, keep the cables off the slab.",
+    "category": "Maintenance",
+    "minutes": "6 min read",
+    "image": "/media/blog/cable-ties-that-fail-in-the-sun-chennai.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Chennai uses ties to keep DC cables on the rail and out of standing water. A white hardware-shop tie chalks and snaps. The cable then lies on the hot slab."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/cable-ties-that-fail-in-the-sun-chennai.jpg",
+        "alt": "UV-resistant cable ties holding solar cables along a metal rail"
+      },
+      {
+        "type": "h2",
+        "text": "Ask what the tie is rated for"
+      },
+      {
+        "type": "p",
+        "html": "Outdoor, UV-stable ties cost little and last. Solar panel installation in Madipakkam should not be finished with the same tie used inside a cupboard. Metal clips with a smooth edge are better still on a long run."
+      },
+      {
+        "type": "h2",
+        "text": "A hanging loop is a fault in the making"
+      },
+      {
+        "type": "p",
+        "html": "Once a tie breaks, the wind works the connector. The next clean should include a look along the rail, not only a wash of the glass."
+      },
+      {
+        "type": "h2",
+        "text": "Do not cinch onto the connector body"
+      },
+      {
+        "type": "p",
+        "html": "The tie holds the cable, not the plug. A crushed connector is a heat point."
+      },
+      {
+        "type": "note",
+        "html": "<strong>Replace a chalky tie when you see it.</strong> It will not survive the next summer."
+      },
+      {
+        "type": "p",
+        "html": "Connector care is covered in <a href=\"/blog/dc-cables-and-connectors-solar-installation-chennai\">DC cables and connectors</a>."
+      }
+    ],
+    "date": "29 December 2026"
+  },
+  {
     "slug": "conduit-route-sketch-solar-chennai",
     "title": "Keep a Cable Sketch after Solar Panel Installation in Chennai",
     "description": "Solar panel installation in Chennai or Madipakkam should leave a one-page sketch of the conduit route so the next electrician does not drill through it.",
