@@ -44,9 +44,13 @@ function formatInr(amount: number) {
 export function SolarCalculator({
   quoteHref = "/quote",
   areaLabel = "Chennai",
+  phoneDisplay = site.phones[0].display,
+  phoneTel = site.phones[0].tel,
 }: {
   quoteHref?: string
   areaLabel?: string
+  phoneDisplay?: string
+  phoneTel?: string
 }) {
   const [biMonthlyBill, setBiMonthlyBill] = useState<number>(5000)
   const [manualKw, setManualKw] = useState<number | null>(null)
@@ -160,7 +164,7 @@ export function SolarCalculator({
     } catch (error) {
       setLeadStatus("error")
       setLeadMessage(
-        `${error instanceof Error ? error.message : "Unable to send right now."} Please call ${site.phones[0].display}.`,
+        `${error instanceof Error ? error.message : "Unable to send right now."} Please call ${phoneDisplay}.`,
       )
     }
   }
@@ -367,10 +371,10 @@ export function SolarCalculator({
                   {leadStatus === "sending" ? "Sending…" : `Get Free ${spec.kw} kW Quote`}
                 </button>
                 <a
-                  href={`tel:${site.phones[0].tel}`}
+                  href={`tel:${phoneTel}`}
                   className="inline-flex h-11 items-center border border-[#b8c4d0] bg-white px-4 text-sm font-semibold text-navy hover:border-navy"
                 >
-                  Call {site.phones[0].display}
+                  Call {phoneDisplay}
                 </a>
               </div>
               {leadMessage ? (

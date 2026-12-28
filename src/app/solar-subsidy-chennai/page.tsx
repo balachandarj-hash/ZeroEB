@@ -18,7 +18,13 @@ export const metadata: Metadata = {
   },
 }
 
-const whatsappUrl = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(
+const pagePhone = {
+  display: "+91 70104 42618",
+  tel: "+917010442618",
+  whatsapp: "917010442618",
+}
+
+const whatsappUrl = `https://wa.me/${pagePhone.whatsapp}?text=${encodeURIComponent(
   "Hi ZeroEB, I'd like to check my ₹1,00,000 solar subsidy eligibility and kW requirement for my Chennai home.",
 )}`
 
@@ -26,7 +32,7 @@ const processSteps = [
   {
     n: "01",
     title: "Free Roof Survey",
-    text: "Our Madipakkam engineer inspects your terrace shadow-free area, slab strength, and last 2–3 TANGEDCO bills.",
+    text: "Our Chennai solar engineer inspects your terrace shadow-free area, slab strength, and last 2–3 TANGEDCO bills.",
   },
   {
     n: "02",
@@ -123,14 +129,14 @@ export default function SolarSubsidyChennaiPage() {
                 Chat on WhatsApp
               </a>
               <a
-                href={`tel:${site.phones[0].tel}`}
+                href={`tel:${pagePhone.tel}`}
                 className="inline-flex h-12 items-center border border-[#b8c4d0] bg-white px-4 text-sm font-semibold text-navy hover:border-navy"
               >
-                Call {site.phones[0].display}
+                Call {pagePhone.display}
               </a>
             </div>
             <p className="mt-5 text-sm font-semibold text-navy">
-              5.0★ Google-rated in Madipakkam · Serving All Chennai Homes · 25-Year Panel Warranty
+              5.0★ Google-rated · Serving All Chennai Homes · 25-Year Panel Warranty
             </p>
           </div>
 
@@ -146,7 +152,7 @@ export default function SolarSubsidyChennaiPage() {
               />
             </div>
             <p className="absolute right-4 bottom-4 max-w-[18rem] bg-navy/90 px-3 py-2 text-xs font-semibold tracking-wide text-white">
-              Madipakkam Office · Free Site Survey Across Chennai
+              Free Site Survey Across All Chennai Zones
             </p>
           </div>
         </Container>
@@ -154,7 +160,12 @@ export default function SolarSubsidyChennaiPage() {
 
       <section id="calculator" className="py-12 md:py-16">
         <Container>
-          <SolarCalculator areaLabel="Chennai" quoteHref="/quote" />
+          <SolarCalculator
+            areaLabel="Chennai"
+            quoteHref="/quote"
+            phoneDisplay={pagePhone.display}
+            phoneTel={pagePhone.tel}
+          />
         </Container>
       </section>
 
@@ -198,7 +209,7 @@ export default function SolarSubsidyChennaiPage() {
         <Container>
           <SectionHeading
             eyebrow="5.0★ Chennai Reviews"
-            title="Trusted by homeowners across Madipakkam & Chennai."
+            title="Trusted by homeowners across Chennai."
           />
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {featuredReviews.map((review) => (
@@ -235,10 +246,10 @@ export default function SolarSubsidyChennaiPage() {
               Send EB Bill on WhatsApp
             </a>
             <a
-              href={`tel:${site.phones[0].tel}`}
+              href={`tel:${pagePhone.tel}`}
               className="inline-flex h-12 items-center border border-white/40 px-5 text-sm font-semibold text-white hover:bg-white hover:text-navy"
             >
-              Call {site.phones[0].display}
+              Call {pagePhone.display}
             </a>
           </div>
         </Container>
