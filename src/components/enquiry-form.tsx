@@ -130,6 +130,19 @@ export function EnquiryForm({
         })
         if (!response.ok) throw new Error("The enquiry desk is unavailable right now.")
       }
+      if (typeof window !== "undefined") {
+        const w = window as Window & {
+          fbq?: (...args: unknown[]) => void
+          gtag?: (...args: unknown[]) => void
+        }
+        w.fbq?.("track", "Lead", {
+          content_name: source,
+          currency: "INR",
+        })
+        w.gtag?.("event", "generate_lead", {
+          event_category: source,
+        })
+      }
       form.reset()
       setStatus("sent")
       setMessage(
