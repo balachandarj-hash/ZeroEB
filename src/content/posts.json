@@ -1,5 +1,57 @@
 [
   {
+    "slug": "rodent-damage-solar-cables-chennai",
+    "title": "Rodents and Solar Panel Installation in Chennai",
+    "description": "Squirrels and rats chew the cable jacket on solar panel installation in Chennai and Madipakkam. A conduit and a mesh close the easy paths.",
+    "category": "Maintenance",
+    "minutes": "6 min read",
+    "image": "/media/blog/rodent-damage-solar-cables-chennai.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Chennai leaves a warm cable run that rodents treat as a path. A chewed jacket is a shock and fire risk, and it is not obvious from the ground."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/rodent-damage-solar-cables-chennai.jpg",
+        "alt": "Solar DC cables protected inside conduit on a Chennai terrace"
+      },
+      {
+        "type": "h2",
+        "text": "Conduit on the exposed run"
+      },
+      {
+        "type": "p",
+        "html": "Where the cable leaves the rail and crosses a wall, it belongs in conduit. Solar panel installation in Madipakkam with a known squirrel problem should not leave a long bare loop “for flexibility”."
+      },
+      {
+        "type": "h2",
+        "text": "Mesh at the array edge"
+      },
+      {
+        "type": "p",
+        "html": "The same mesh that keeps pigeons out keeps some of the climbing routes out. It has to be fixed so it does not itself shade a cell. See the bird-mesh note before you add a sheet of net at random."
+      },
+      {
+        "type": "h2",
+        "text": "If you see teeth marks"
+      },
+      {
+        "type": "p",
+        "html": "Switch the plant off the way the handover showed you, and call the installer. Do not tape a chewed DC cable and turn it back on."
+      },
+      {
+        "type": "note",
+        "html": "<strong>Tape is not a repair for a DC cable.</strong> The jacket has to be replaced or the run re-terminated by someone who works on that voltage."
+      },
+      {
+        "type": "p",
+        "html": "Pigeon protection is in <a href=\"/blog/bird-mesh-solar-panel-installation-madipakkam\">bird mesh</a>."
+      }
+    ],
+    "date": "30 December 2026"
+  },
+  {
     "slug": "cable-ties-that-fail-in-the-sun-chennai",
     "title": "Cable Ties after Solar Panel Installation in Chennai",
     "description": "Ordinary nylon ties on solar panel installation in Chennai and Madipakkam go brittle in the sun. UV-stable ties, and a check each year, keep the cables off the slab.",
