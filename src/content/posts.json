@@ -1,5 +1,57 @@
 [
   {
+    "slug": "label-the-solar-breaker-madipakkam",
+    "title": "Label the Solar Breaker after Solar Panel Installation in Madipakkam",
+    "description": "Solar panel installation in Madipakkam or Chennai should leave a labelled breaker so anyone in the house can isolate the plant without guessing.",
+    "category": "Installation guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/label-the-solar-breaker-madipakkam.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Madipakkam ends at a breaker that often looks like every other breaker in the board. In a hurry, nobody knows which one it is."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/label-the-solar-breaker-madipakkam.jpg",
+        "alt": "A labelled solar AC breaker inside a household distribution board"
+      },
+      {
+        "type": "h2",
+        "text": "A written label, not a memory"
+      },
+      {
+        "type": "p",
+        "html": "“Solar AC” on the breaker and the same words in the handover note. Solar panel installation in Chennai also needs the DC isolator labelled at the inverter, so the two switches are not confused."
+      },
+      {
+        "type": "h2",
+        "text": "Show two people"
+      },
+      {
+        "type": "p",
+        "html": "The person who paid for the plant may be travelling when a fault appears. A second adult should be able to switch it off and say what they did."
+      },
+      {
+        "type": "h2",
+        "text": "Do not hide the board"
+      },
+      {
+        "type": "p",
+        "html": "A cupboard in front of the DB is how breakers get forgotten. Keep the door usable."
+      },
+      {
+        "type": "note",
+        "html": "<strong>If the label is missing on day one, ask before the crew leaves.</strong> It takes a minute."
+      },
+      {
+        "type": "p",
+        "html": "A labelled board is part of the handover described in <a href=\"/blog/what-happens-after-solar-panel-installation\">what happens after installation</a>."
+      }
+    ],
+    "date": "31 December 2026"
+  },
+  {
     "slug": "rodent-damage-solar-cables-chennai",
     "title": "Rodents and Solar Panel Installation in Chennai",
     "description": "Squirrels and rats chew the cable jacket on solar panel installation in Chennai and Madipakkam. A conduit and a mesh close the easy paths.",
