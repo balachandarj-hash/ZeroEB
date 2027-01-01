@@ -1,5 +1,57 @@
 [
   {
+    "slug": "family-shutdown-steps-solar-chennai",
+    "title": "What the Family Should Do if Solar Panel Installation in Chennai Trips",
+    "description": "A short shutdown order for solar panel installation in Chennai and Madipakkam: read the screen, use the labelled breaker, and do not open the cover.",
+    "category": "Technical guide",
+    "minutes": "6 min read",
+    "image": "/media/blog/family-shutdown-steps-solar-chennai.jpg",
+    "blocks": [
+      {
+        "type": "p",
+        "html": "Solar panel installation in Chennai will trip a few times in a year for grid reasons. The household needs a sequence that does not depend on the person who met the installer."
+      },
+      {
+        "type": "img",
+        "src": "/media/blog/family-shutdown-steps-solar-chennai.jpg",
+        "alt": "A family member reading a solar inverter display without opening the cover"
+      },
+      {
+        "type": "h2",
+        "text": "Read, then switch"
+      },
+      {
+        "type": "p",
+        "html": "Photograph the screen. Use the labelled AC breaker if the handover said that is the first switch. Solar panel installation in Madipakkam is not made safer by unscrewing the inverter lid."
+      },
+      {
+        "type": "h2",
+        "text": "Wait before a second try"
+      },
+      {
+        "type": "p",
+        "html": "One reset after the grid looks normal is reasonable. A third reset in an hour means stop and call. Repeated closing onto a fault helps nothing."
+      },
+      {
+        "type": "h2",
+        "text": "Who to call"
+      },
+      {
+        "type": "p",
+        "html": "The installer number should be on the inverter door, not only in a chat thread. Say the code and the time of day."
+      },
+      {
+        "type": "note",
+        "html": "<strong>Nobody in the house opens the inverter.</strong> There is no user-serviceable part behind that cover."
+      },
+      {
+        "type": "p",
+        "html": "Voltage trips, which are the common afternoon case, are explained in <a href=\"/blog/grid-voltage-trips-solar-inverter-chennai\">grid voltage trips</a>."
+      }
+    ],
+    "date": "1 January 2027"
+  },
+  {
     "slug": "label-the-solar-breaker-madipakkam",
     "title": "Label the Solar Breaker after Solar Panel Installation in Madipakkam",
     "description": "Solar panel installation in Madipakkam or Chennai should leave a labelled breaker so anyone in the house can isolate the plant without guessing.",
