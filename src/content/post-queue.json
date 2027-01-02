@@ -1,56 +1,5 @@
 [
   {
-    "slug": "long-vacation-solar-checklist-madipakkam",
-    "title": "Leaving Town after Solar Panel Installation in Madipakkam",
-    "description": "Solar panel installation in Madipakkam or Chennai can stay on while you travel. Lock the terrace, tell a neighbour what the noises mean, and do not shut the plant off out of habit.",
-    "category": "Maintenance",
-    "minutes": "6 min read",
-    "image": "/media/blog/long-vacation-solar-checklist-madipakkam.jpg",
-    "blocks": [
-      {
-        "type": "p",
-        "html": "Solar panel installation in Madipakkam does not need to be switched off for a fortnight away. The house still has a connection, the net meter still records export, and an inverter that is off is just a roof ornament."
-      },
-      {
-        "type": "img",
-        "src": "/media/blog/long-vacation-solar-checklist-madipakkam.jpg",
-        "alt": "A locked terrace door with solar panels visible beyond it"
-      },
-      {
-        "type": "h2",
-        "text": "Leave it generating"
-      },
-      {
-        "type": "p",
-        "html": "Turn off the loads you care about, not the solar breaker. Solar panel installation in Chennai keeps exporting surplus while you are away. That is the point of the net meter."
-      },
-      {
-        "type": "h2",
-        "text": "Lock the terrace"
-      },
-      {
-        "type": "p",
-        "html": "An empty house with an open stair is an invitation. The array itself is bolted. Loose pots are what blow around."
-      },
-      {
-        "type": "h2",
-        "text": "Ask someone to glance, not to tinker"
-      },
-      {
-        "type": "p",
-        "html": "A neighbour who can hear an unusual alarm and call you is useful. A neighbour with the inverter password and a screwdriver is not the plan."
-      },
-      {
-        "type": "note",
-        "html": "<strong>Share the installer number, not the cabinet key.</strong> Most trips can wait until you are back if the breaker has done its job."
-      },
-      {
-        "type": "p",
-        "html": "Export while you are away is the same mechanism as in <a href=\"/blog/excess-solar-units-chennai-net-metering\">excess units and net metering</a>."
-      }
-    ]
-  },
-  {
     "slug": "landlord-permission-for-solar-chennai",
     "title": "Landlord Permission for Solar Panel Installation in Chennai",
     "description": "A tenant planning solar panel installation in Chennai or Madipakkam needs the owner’s written yes before anyone drills the slab.",
